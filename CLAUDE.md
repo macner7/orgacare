@@ -11,7 +11,7 @@
 - **Τύπος:** static HTML + Tailwind CSS v4 (CLI build) + vanilla JS
 - **Βάση δεδομένων:** καμία
 - **Hosting / domain:** <εκκρεμεί>
-- **GitHub repo:** `macner7/orgacare` (private) — <εκκρεμεί δημιουργία>
+- **GitHub repo:** `macner7/orgacare` (private) — https://github.com/macner7/orgacare
 
 ## Πώς τρέχει τοπικά
 ```
