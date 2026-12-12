@@ -415,3 +415,42 @@ input[type="range"]::-moz-range-thumb {
     transition: none !important;
   }
 }
+
+/* ---------- Hero featured card ----------
+ * Fades in on load, then the photo "breathes" (slow zoom in/out with a soft brightness fade).
+ * Respects reduced motion. */
+.hero-card {
+  animation: card-in 1.4s var(--ease-premium) both;
+}
+
+.hero-card-img {
+  animation: olive-breathe 16s ease-in-out infinite alternate;
+  transform-origin: 60% 40%;
+}
+
+.hero-card-caption {
+  animation: caption-in 1.2s var(--ease-premium) 0.5s both;
+}
+
+@keyframes card-in {
+  from { opacity: 0; transform: translateY(28px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes olive-breathe {
+  0% { transform: scale(1); filter: brightness(0.82) saturate(0.95); }
+  100% { transform: scale(1.12); filter: brightness(1.02) saturate(1.08); }
+}
+
+@keyframes caption-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-card,
+  .hero-card-img,
+  .hero-card-caption {
+    animation: none !important;
+  }
+}
