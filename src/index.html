@@ -47,7 +47,7 @@
       "telephone": "+306947728664",
       "image": "{{SITE_URL}}/assets/img/og-image.jpg",
       "logo": "{{SITE_URL}}/assets/orgacare_logo_full.png",
-      "founder": { "@type": "Person", "name": "Γιώργος" },
+      "founder": { "@type": "Person", "name": "Γιώργος", "image": "{{SITE_URL}}/assets/img/george.webp" },
       "knowsLanguage": ["el", "en"],
       "areaServed": ["Ερμιόνη", "Ερμιονίδα", "Κρανίδι", "Πόρτο Χέλι", "Κοιλάδα", "Κόστα", "Θερμησία", "Δίδυμα", "Αργολίδα"],
       "address": { "@type": "PostalAddress", "addressLocality": "Ερμιονίδα", "addressRegion": "Αργολίδα", "addressCountry": "GR" },
@@ -488,10 +488,12 @@
       <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-14 lg:gap-20 items-center reveal">
 
         <figure class="lg:col-span-5 relative max-w-md w-full mx-auto">
-          <div class="arch aspect-[4/5] shadow-xl">
-            <!-- Replace with George's real portrait -->
-            <img src="assets/img/founder.webp" alt="Ο Γιώργος, ιδρυτής της OrgaCare" data-en-alt="George, founder of OrgaCare"
-              width="900" height="900" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          <div class="media-zoom relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl ring-1 ring-earth-700/10">
+            <img src="assets/img/george.webp" alt="Ο Γιώργος, ιδρυτής της OrgaCare, με θέα τους ελαιώνες" data-en-alt="George, founder of OrgaCare, overlooking the olive groves"
+              width="900" height="1125" sizes="(min-width: 1024px) 448px, 92vw"
+              srcset="assets/img/george-560.webp 560w, assets/img/george.webp 900w"
+              loading="lazy" decoding="async" class="w-full h-full object-cover object-[20%_30%]">
+            <div class="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-forest-950/35 to-transparent"></div>
           </div>
           <figcaption class="absolute -bottom-6 left-6 right-6 sm:left-auto sm:-right-6 sm:w-64 bg-cream border border-earth-700/10 rounded-2xl p-5 shadow-lg">
             <p class="font-serif text-xl text-forest-900 lang-el">Γιώργος</p>

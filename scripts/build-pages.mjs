@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 
 // Set once the domain is known, e.g. 'https://orgacare.gr' (no trailing slash).
-const SITE_URL = process.env.SITE_URL || '';
+const SITE_URL = process.env.SITE_URL ?? 'https://orgacare.gr';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const source = readFileSync(join(root, 'src/index.html'), 'utf8');

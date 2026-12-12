@@ -10,8 +10,8 @@
 ## Tech stack
 - **Τύπος:** static HTML + Tailwind CSS v4 (CLI build) + vanilla JS
 - **Βάση δεδομένων:** καμία
-- **Hosting / domain:** <εκκρεμεί>
-- **GitHub repo:** `macner7/orgacare` (private) — https://github.com/macner7/orgacare
+- **Hosting / domain:** https://orgacare.gr (hosting: <εκκρεμεί>)
+- **GitHub repo:** `macner7/orgacare` (**public**) — https://github.com/macner7/orgacare
 
 ## Πώς τρέχει τοπικά
 ```
@@ -24,7 +24,7 @@ python3 -m http.server 8000
 ## Conventions
 - **Επεξεργάζεσαι ΜΟΝΟ το `src/index.html`.** Τα `index.html` και `en/index.html` είναι generated (`scripts/build-pages.mjs`) — τα ξαναχτίζεις με `npm run build` και τα κάνεις commit.
 - Δίγλωσσο source: `.lang-el` / `.lang-en` για στοιχεία, `data-en-<attr>` / `data-en-text` για attributes και κείμενο (placeholder, alt, aria-label, meta content, option).
-- Όταν μπει domain: `SITE_URL` στο `scripts/build-pages.mjs` (canonical, hreflang, og, JSON-LD).
+- Domain: `SITE_URL` στο `scripts/build-pages.mjs` (canonical, hreflang, og, JSON-LD) — ίδιο domain και σε `robots.txt` / `sitemap.xml`.
 - Το `main.js` διαβάζει τη γλώσσα από `<html lang>`.
 - Φωνή κειμένων: «εμείς» (OrgaCare), ο Γιώργος σε τρίτο πρόσωπο, προς τον πελάτη πληθυντικός ευγενείας.
 - Γραμματοσειρές: Piazzolla (serif τίτλοι, κλάση `.display`) + Commissioner (UI/κείμενο) — **πρέπει** να υποστηρίζουν ελληνικά.
@@ -35,7 +35,6 @@ python3 -m http.server 8000
 <εκκρεμεί> — ποτέ deploy χωρίς έγκρισή μου.
 
 ## Σημειώσεις / εκκρεμότητες
-- Όταν οριστεί domain: απόλυτα URLs σε `og:image`, `canonical`, `og:url`, JSON-LD `url`/`image`.
-- Όλες οι φωτογραφίες (και του «Γιώργου») είναι AI — να αντικατασταθούν με αληθινές.
+- Η φωτογραφία του Γιώργου είναι αληθινή (πρωτότυπο: `src/photos/george-original.jpeg`)· οι υπόλοιπες είναι ακόμα AI — να αντικατασταθούν με αληθινές δουλειές.
 - Calculator & «έως 60%»: ο πελάτης αποφάσισε να μείνουν· ενδεικτικά, με γεωπονική εξήγηση στο site.
 - Ενότητα «Φροντίδα βίλας» (#care) και «Μιλάτε απευθείας με τον Γιώργο»: να επιβεβαιωθεί με τον Γιώργο ότι τα προσφέρει (φωτο-αναφορά WhatsApp, πρόγραμμα επισκέψεων, εξυπηρέτηση στα αγγλικά).
