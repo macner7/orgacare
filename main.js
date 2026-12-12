@@ -162,6 +162,11 @@ function initLanguageSwitcher() {
     if (typeof window.updateCalculatorLanguage === 'function') {
       window.updateCalculatorLanguage(lang);
     }
+
+    [btnEl, mobEl].forEach((b) => b && b.setAttribute('aria-pressed', String(lang === 'el')));
+    [btnEn, mobEn].forEach((b) => b && b.setAttribute('aria-pressed', String(lang === 'en')));
+
+    document.documentElement.classList.remove('lang-boot-en');
   }
 
   if (btnEl) btnEl.addEventListener('click', () => setLanguage('el'));
@@ -185,8 +190,16 @@ function initMobileMenu() {
 
   if (!menuBtn || !mobileMenu) return;
 
+  function setMenuA11y(open) {
+    menuBtn.setAttribute('aria-expanded', String(open));
+    mobileMenu.setAttribute('aria-hidden', String(!open));
+    if (open) mobileMenu.removeAttribute('inert');
+    else mobileMenu.setAttribute('inert', '');
+  }
+
   function toggleMenu() {
     const isOpen = mobileMenu.classList.contains('translate-x-0');
+    setMenuA11y(!isOpen);
 
     if (isOpen) {
       mobileMenu.classList.remove('translate-x-0');
@@ -206,6 +219,13 @@ function initMobileMenu() {
   }
 
   menuBtn.addEventListener('click', toggleMenu);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('translate-x-0')) {
+      toggleMenu();
+      menuBtn.focus();
+    }
+  });
 
   mobileLinks.forEach((link) => {
     link.addEventListener('click', () => {
@@ -326,16 +346,18 @@ function initEcoCycle() {
 
   let activeStep = 1;
   let autoplayTimer = null;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cyclePanel = document.getElementById('cycle-panel');
+  const cycleSection = document.getElementById('eco-cycle');
 
   function renderStep(step, animate = true) {
     activeStep = parseInt(step, 10);
 
     nodes.forEach((node) => {
-      if (parseInt(node.getAttribute('data-step'), 10) === activeStep) {
-        node.classList.add('active', 'pulse-glow');
-      } else {
-        node.classList.remove('active', 'pulse-glow');
-      }
+      const isActive = parseInt(node.getAttribute('data-step'), 10) === activeStep;
+      node.classList.toggle('active', isActive);
+      node.classList.toggle('pulse-glow', isActive);
+      node.setAttribute('aria-pressed', String(isActive));
     });
 
     const applyContent = () => {
@@ -376,12 +398,21 @@ function initEcoCycle() {
   nodes.forEach((node) => {
     node.addEventListener('click', () => {
       const step = node.getAttribute('data-step');
+      // Announce to screen readers only when the user picks a step
+      if (cyclePanel) cyclePanel.setAttribute('aria-live', 'polite');
       renderStep(step, true);
-      resetAutoplay();
+      stopAutoplay(); // user took control — don't change content under them
     });
   });
 
+  function stopAutoplay() {
+    clearInterval(autoplayTimer);
+    autoplayTimer = null;
+  }
+
   function startAutoplay() {
+    if (reduceMotion || autoplayTimer) return;
+    if (cyclePanel) cyclePanel.setAttribute('aria-live', 'off');
     autoplayTimer = setInterval(() => {
       let nextStep = activeStep + 1;
       if (nextStep > 3) nextStep = 1;
@@ -389,9 +420,13 @@ function initEcoCycle() {
     }, 8500);
   }
 
-  function resetAutoplay() {
-    clearInterval(autoplayTimer);
-    startAutoplay();
+  // Pause while the visitor is reading or navigating inside the section
+  let userEngaged = false;
+  if (cycleSection) {
+    cycleSection.addEventListener('mouseenter', stopAutoplay);
+    cycleSection.addEventListener('mouseleave', () => { if (!userEngaged) startAutoplay(); });
+    cycleSection.addEventListener('focusin', stopAutoplay);
+    nodes.forEach((n) => n.addEventListener('click', () => { userEngaged = true; }));
   }
 
   renderStep(1, false);
@@ -550,8 +585,16 @@ window.handleFormSubmit = function (event) {
   const errorAlert = document.getElementById('form-error');
   const successToast = document.getElementById('success-toast');
 
-  if (!name.value.trim() || !phone.value.trim()) {
+  const phoneDigits = phone.value.replace(/\D/g, '');
+  const nameOk = name.value.trim().length >= 2;
+  const phoneOk = phoneDigits.length >= 10 && phoneDigits.length <= 15;
+
+  name.setAttribute('aria-invalid', String(!nameOk));
+  phone.setAttribute('aria-invalid', String(!phoneOk));
+
+  if (!nameOk || !phoneOk) {
     if (errorAlert) errorAlert.classList.remove('hidden');
+    (nameOk ? phone : name).focus();
     return;
   }
 
@@ -581,12 +624,8 @@ window.handleFormSubmit = function (event) {
     }, 6500);
   }
 
-  // Reset form fields cleanly
-  name.value = '';
-  phone.value = '';
-  if (area) area.value = '';
-  if (details) details.value = '';
-  if (service) service.selectedIndex = 0;
+  // Fields are intentionally kept: if WhatsApp didn't open (e.g. not installed),
+  // the visitor can retry or call without retyping everything.
 };
 
 /* ==========================================================================

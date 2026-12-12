@@ -3,7 +3,10 @@
  * Boutique Mediterranean Luxury & Organic Craft Stylesheet
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+/* Source stylesheet — build with `npm run build` → css/style.min.css
+ * Fonts (loaded via <link> in index.html): Commissioner (display) + Inter (body),
+ * both with full Greek support. */
+@import "tailwindcss";
 
 @theme {
   --color-forest-dark: var(--forest-dark);
@@ -18,8 +21,8 @@
   --color-accent-gold: var(--accent-gold);
   --color-accent-sage: var(--accent-sage);
 
-  --font-display: "Plus Jakarta Sans", sans-serif;
-  --font-sans: "Inter", sans-serif;
+  --font-display: "Commissioner", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 :root {
@@ -46,7 +49,7 @@
 }
 
 body {
-  font-family: 'Inter', sans-serif;
+  font-family: var(--font-sans);
   background-color: var(--warm-beige);
   color: var(--earth-dark);
   overflow-x: hidden;
@@ -54,7 +57,25 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+/* Keyboard focus — visible ring for keyboard users only (mouse clicks stay clean) */
+:focus-visible:not(input, select, textarea) {
+  outline: 2px solid var(--accent-gold) !important;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Returning EN visitors: hide the page for the first paint until JS swaps languages
+ * (inline boot script removes this class after 1.5s at the latest). */
+.lang-boot-en body {
+  visibility: hidden;
+}
+
+[aria-invalid="true"] {
+  border-color: #dc2626 !important;
 }
 
 /* Tactile Organic Linen Paper Texture (Subtle, Ultra-Lightweight SVG) */
@@ -164,14 +185,15 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 10px 24px -6px rgba(31, 157, 85, 0.45);
 }
 
-/* --- Scroll Reveal Animations --- */
-.reveal {
+/* --- Scroll Reveal Animations ---
+ * Only hidden when JS is running (html.js), so content stays visible without JS. */
+.js .reveal {
   opacity: 0;
   transform: translateY(22px);
   transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.reveal.visible {
+.js .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
