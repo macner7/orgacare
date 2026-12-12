@@ -18,13 +18,14 @@
 npm install
 npm run build        # src/index.html → index.html (EL) + en/index.html (EN), και src/input.css → css/style.min.css
 npm run watch:css    # μόνο CSS, κατά την ανάπτυξη
+npm run dist         # build + φάκελος dist/ για upload
 python3 -m http.server 8000
 ```
 
 ## Conventions
 - **Επεξεργάζεσαι ΜΟΝΟ το `src/index.html`.** Τα `index.html` και `en/index.html` είναι generated (`scripts/build-pages.mjs`) — τα ξαναχτίζεις με `npm run build` και τα κάνεις commit.
 - Δίγλωσσο source: `.lang-el` / `.lang-en` για στοιχεία, `data-en-<attr>` / `data-en-text` για attributes και κείμενο (placeholder, alt, aria-label, meta content, option).
-- Domain: `SITE_URL` στο `scripts/build-pages.mjs` (canonical, hreflang, og, JSON-LD) — ίδιο domain και σε `robots.txt` / `sitemap.xml`.
+- Domain: `SITE_URL` στο `scripts/build-pages.mjs` (canonical, hreflang, og, JSON-LD) — τα `robots.txt` / `sitemap.xml` παράγονται από το ίδιο build.
 - Το `main.js` διαβάζει τη γλώσσα από `<html lang>`.
 - Φωνή κειμένων: «εμείς» (OrgaCare), ο Γιώργος σε τρίτο πρόσωπο, προς τον πελάτη πληθυντικός ευγενείας.
 - Γραμματοσειρές: Piazzolla (serif τίτλοι, κλάση `.display`) + Commissioner (UI/κείμενο) — **πρέπει** να υποστηρίζουν ελληνικά.
@@ -32,7 +33,10 @@ python3 -m http.server 8000
 - Μετά από αλλαγή σε κλάσεις Tailwind: `npm run build`.
 
 ## Deploy
-<εκκρεμεί> — ποτέ deploy χωρίς έγκρισή μου.
+- `npm run dist` → φάκελος `dist/` με ΜΟΝΟ τα δημόσια αρχεία (σελίδες, css, main.js, εικόνες που χρησιμοποιούνται, robots, sitemap). Ανεβαίνει μόνο το `dist/`.
+- Netlify / Cloudflare Pages: build command `npm run dist`, publish directory `dist`.
+- Δοκιμαστικό URL πριν το orgacare.gr: `SITE_URL=https://<staging-url> npm run dist` (αλλιώς τα previews/canonical δείχνουν στο orgacare.gr).
+- Hosting: <εκκρεμεί> — ποτέ deploy χωρίς έγκρισή μου.
 
 ## Σημειώσεις / εκκρεμότητες
 - Η φωτογραφία του Γιώργου είναι αληθινή (πρωτότυπο: `src/photos/george-original.jpeg`)· οι υπόλοιπες είναι ακόμα AI — να αντικατασταθούν με αληθινές δουλειές.

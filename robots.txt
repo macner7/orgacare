@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /src/
-Disallow: /scripts/
 
 Sitemap: https://orgacare.gr/sitemap.xml

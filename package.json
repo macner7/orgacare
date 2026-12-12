@@ -5,7 +5,8 @@
     "build": "npm run build:pages && npm run build:css",
     "build:pages": "node scripts/build-pages.mjs",
     "build:css": "tailwindcss -i src/input.css -o css/style.min.css --minify",
-    "watch:css": "tailwindcss -i src/input.css -o css/style.min.css --watch"
+    "watch:css": "tailwindcss -i src/input.css -o css/style.min.css --watch",
+    "dist": "npm run build && node scripts/dist.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",

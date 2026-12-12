@@ -17,3 +17,6 @@ backups/
 Thumbs.db
 .vscode/
 .idea/
+
+# Deploy bundle (npm run dist)
+dist/

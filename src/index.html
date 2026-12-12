@@ -37,7 +37,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <!-- Local Business Structured Data -->
-  <script type="application/ld+json">
+  <script type="application/ld+json" class="lang-el">
     {
       "@context": "https://schema.org",
       "@type": "LandscapingBusiness",
@@ -61,6 +61,34 @@
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Κλάδεμα ελαιώνων & δέντρων" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Φύτευση & μεσογειακοί κήποι" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Φροντίδα κήπων βιλών & εξοχικών" } }
+        ]
+      }
+    }
+  </script>
+  <script type="application/ld+json" class="lang-en hidden">
+    {
+      "@context": "https://schema.org",
+      "@type": "LandscapingBusiness",
+      "name": "OrgaCare",
+      "url": "{{SITE_URL}}/en/",
+      "description": "100% organic garden and villa care, plot clearing, rotary tilling, pruning and on-site wood chipping without chemicals in Ermionida, Argolida, Greece.",
+      "telephone": "+306947728664",
+      "image": "{{SITE_URL}}/assets/img/og-image.jpg",
+      "logo": "{{SITE_URL}}/assets/orgacare_logo_full.png",
+      "founder": { "@type": "Person", "name": "George", "image": "{{SITE_URL}}/assets/img/george.webp" },
+      "knowsLanguage": ["el", "en"],
+      "areaServed": ["Ermioni", "Ermionida", "Kranidi", "Porto Heli", "Koilada", "Kosta", "Thermisia", "Didyma", "Argolida"],
+      "address": { "@type": "PostalAddress", "addressLocality": "Ermionida", "addressRegion": "Argolida", "addressCountry": "GR" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "OrgaCare services",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plot clearing & fire prevention" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Rotary tilling & soil preparation" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "On-site wood chipping" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Olive grove & tree pruning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Planting & Mediterranean gardens" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Villa & holiday-home garden care" } }
         ]
       }
     }
@@ -137,12 +165,12 @@
           <img src="assets/img/orgacare-icon.webp" alt="" width="40" height="40" class="w-10 h-10 object-contain">
           <span class="flex flex-col leading-none">
             <span class="font-serif font-semibold text-xl text-forest-900">OrgaCare</span>
-            <span class="text-[11px] text-earth-500 mt-1 lang-el">Ερμιονίδα · Βιολογική φροντίδα</span>
-            <span class="text-[11px] text-earth-500 mt-1 lang-en hidden">Ermionida · Organic care</span>
+            <span class="text-[11px] text-earth-500 mt-1 lg:hidden xl:block lang-el">Ερμιονίδα · Βιολογική φροντίδα</span>
+            <span class="text-[11px] text-earth-500 mt-1 lg:hidden xl:block lang-en hidden">Ermionida · Organic care</span>
           </span>
         </a>
 
-        <ul class="hidden lg:flex items-center gap-6 xl:gap-8 text-[14px] font-medium text-earth-700">
+        <ul class="hidden lg:flex items-center gap-5 xl:gap-8 text-[13.5px] xl:text-[14px] font-medium text-earth-700">
           <li><a href="#services" class="nav-link hover:text-forest-800"><span class="lang-el">Υπηρεσίες</span><span class="lang-en hidden">Services</span></a></li>
           <li><a href="#care" class="nav-link hover:text-forest-800"><span class="lang-el">Φροντίδα βίλας</span><span class="lang-en hidden">Villa care</span></a></li>
           <li><a href="#about" class="nav-link hover:text-forest-800"><span class="lang-el">Ο Γιώργος</span><span class="lang-en hidden">About George</span></a></li>
@@ -150,7 +178,7 @@
           <li><a href="#seasons" class="nav-link hover:text-forest-800"><span class="lang-el">Εποχές</span><span class="lang-en hidden">Seasons</span></a></li>
         </ul>
 
-        <div class="flex items-center gap-3 flex-shrink-0">
+        <div class="flex items-center gap-3 lg:gap-2.5 xl:gap-3 flex-shrink-0">
           <!-- Language links (separate pages) -->
           <div class="flex items-center text-[12px] font-semibold tracking-wide rounded-full border border-earth-700/15 p-0.5" role="group" aria-label="Γλώσσα / Language">
             <a href="./" data-en-href="../" hreflang="el" lang="el"
@@ -161,12 +189,12 @@
               aria-current="false" data-en-aria-current="true">EN</a>
           </div>
 
-          <a href="tel:+306947728664" class="hidden sm:flex xl:hidden w-10 h-10 rounded-full bg-forest-800/8 text-forest-800 items-center justify-center hover:bg-forest-800/15 transition-colors"
+          <a href="tel:+306947728664" class="hidden sm:flex lg:hidden w-10 h-10 rounded-full bg-forest-800/8 text-forest-800 items-center justify-center hover:bg-forest-800/15 transition-colors"
             aria-label="Τηλέφωνο 694 772 8664" data-en-aria-label="Call +30 694 772 8664">
             <i class="ph ph-phone text-lg"></i>
           </a>
 
-          <a href="#contact" class="hidden xl:inline-flex btn btn-forest px-5 py-2.5 text-[13px]">
+          <a href="#contact" class="hidden lg:inline-flex btn btn-forest px-4 xl:px-5 py-2.5 text-[13px] whitespace-nowrap">
             <span class="lang-el">Δωρεάν εκτίμηση</span><span class="lang-en hidden">Free estimate</span>
           </a>
 
@@ -616,10 +644,15 @@
 
           <div id="cycle-panel" class="lg:col-span-6 flex flex-col">
             <span class="font-serif italic text-4xl text-gold-dark" id="cycle-step-num">01</span>
-            <span class="text-xs font-semibold tracking-[0.16em] uppercase text-earth-500 mt-4" id="cycle-greek-title"></span>
-            <h4 class="font-serif text-2xl text-forest-900 mt-1" id="cycle-english-title"></h4>
-            <p class="text-earth-700/90 leading-relaxed mt-4 min-h-[96px] fade-transition" id="cycle-description"></p>
-            <ul class="flex flex-col gap-2.5 text-sm text-earth-700/90 mt-5 fade-transition" id="cycle-bullet-list"></ul>
+            <span class="text-xs font-semibold tracking-[0.16em] uppercase text-earth-500 mt-4" id="cycle-greek-title" data-en-text="Pruning &amp; clearing">Κλάδεμα &amp; καθαρισμός</span>
+            <h4 class="font-serif text-2xl text-forest-900 mt-1" id="cycle-english-title" data-en-text="Selective pruning that respects the tree">Επιλεκτικό κλάδεμα με σεβασμό στο δέντρο</h4>
+            <p class="text-earth-700/90 leading-relaxed mt-4 min-h-[96px] fade-transition" id="cycle-description"
+              data-en-text="We prune olives, fruit and ornamental trees with proper technique so light and air can reach inside. We never burn or dump the branches — they are valuable raw material for your own soil.">Κλαδεύουμε ελιές, οπωροφόρα και καλλωπιστικά δέντρα με σωστή τεχνική, ώστε να μπαίνει φως και αέρας. Δεν καίμε και δεν πετάμε ποτέ τα κλαδιά — είναι πολύτιμη πρώτη ύλη για το ίδιο σας το χώμα.</p>
+            <ul class="flex flex-col gap-2.5 text-sm text-earth-700/90 mt-5 fade-transition" id="cycle-bullet-list">
+              <li class="flex items-start gap-2.5"><i class="ph ph-check text-forest-700 mt-0.5 flex-shrink-0"></i><span class="lang-el">Καλύτερος αερισμός και φυσική πρόληψη ασθενειών, χωρίς ψεκασμούς</span><span class="lang-en hidden">Better airflow and natural disease prevention, without sprays</span></li>
+              <li class="flex items-start gap-2.5"><i class="ph ph-check text-forest-700 mt-0.5 flex-shrink-0"></i><span class="lang-el">Καθαρές τομές που βοηθούν το δέντρο να δυναμώσει και να καρπίσει</span><span class="lang-en hidden">Clean cuts that help the tree grow stronger and fruit better</span></li>
+              <li class="flex items-start gap-2.5"><i class="ph ph-check text-forest-700 mt-0.5 flex-shrink-0"></i><span class="lang-el">Μηδενικό κόστος αποκομιδής — όλα αξιοποιούνται επιτόπου</span><span class="lang-en hidden">Zero haulage costs — everything is used on-site</span></li>
+            </ul>
           </div>
         </div>
 

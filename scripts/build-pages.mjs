@@ -19,7 +19,9 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 
-// Set once the domain is known, e.g. 'https://orgacare.gr' (no trailing slash).
+// Live domain (no trailing slash). For a staging deploy build with the staging URL instead:
+//   SITE_URL=https://orgacare.netlify.app npm run build
+// otherwise WhatsApp/Viber previews and canonical links point at orgacare.gr.
 const SITE_URL = process.env.SITE_URL ?? 'https://orgacare.gr';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -94,4 +96,16 @@ function build(lang) {
 
 build('el');
 build('en');
-if (!SITE_URL) console.log('ℹ SITE_URL not set — canonical/hreflang/og URLs are relative. Set it once the domain is known.');
+
+// robots.txt + sitemap.xml follow SITE_URL, so a staging URL never points crawlers/previews at the wrong host
+const base = SITE_URL || '';
+writeFileSync(join(root, 'robots.txt'), `User-agent: *\nAllow: /\n${base ? `\nSitemap: ${base}/sitemap.xml\n` : ''}`);
+const alt = ['el', 'en'].map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${base}${LANGS[l].path}"/>`)
+  .concat(`    <xhtml:link rel="alternate" hreflang="x-default" href="${base}${LANGS.en.path}"/>`).join('\n');
+writeFileSync(join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${['el', 'en'].map((l) => `  <url>\n    <loc>${base}${LANGS[l].path}</loc>\n${alt}\n  </url>`).join('\n')}
+</urlset>
+`);
+console.log(`✓ robots.txt + sitemap.xml  (${base || 'relative URLs'})`);
+if (!SITE_URL) console.log('ℹ SITE_URL is empty — canonical/hreflang/og URLs are relative.');
