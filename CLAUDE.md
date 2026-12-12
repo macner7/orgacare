@@ -16,15 +16,18 @@
 ## Πώς τρέχει τοπικά
 ```
 npm install
-npm run build        # src/input.css → css/style.min.css (commit-άρεται, για deploy χωρίς build)
-npm run watch        # κατά την ανάπτυξη
+npm run build        # src/index.html → index.html (EL) + en/index.html (EN), και src/input.css → css/style.min.css
+npm run watch:css    # μόνο CSS, κατά την ανάπτυξη
 python3 -m http.server 8000
 ```
 
 ## Conventions
-- Περιεχόμενο: ελληνικά (default) + αγγλικά, με `.lang-el` / `.lang-en` spans (main.js εναλλάσσει).
+- **Επεξεργάζεσαι ΜΟΝΟ το `src/index.html`.** Τα `index.html` και `en/index.html` είναι generated (`scripts/build-pages.mjs`) — τα ξαναχτίζεις με `npm run build` και τα κάνεις commit.
+- Δίγλωσσο source: `.lang-el` / `.lang-en` για στοιχεία, `data-en-<attr>` / `data-en-text` για attributes και κείμενο (placeholder, alt, aria-label, meta content, option).
+- Όταν μπει domain: `SITE_URL` στο `scripts/build-pages.mjs` (canonical, hreflang, og, JSON-LD).
+- Το `main.js` διαβάζει τη γλώσσα από `<html lang>`.
 - Φωνή κειμένων: «εμείς» (OrgaCare), ο Γιώργος σε τρίτο πρόσωπο, προς τον πελάτη πληθυντικός ευγενείας.
-- Γραμματοσειρές: Commissioner (τίτλοι) + Inter (κείμενο) — **πρέπει** να υποστηρίζουν ελληνικά.
+- Γραμματοσειρές: Piazzolla (serif τίτλοι, κλάση `.display`) + Commissioner (UI/κείμενο) — **πρέπει** να υποστηρίζουν ελληνικά.
 - Εικόνες: βελτιστοποιημένες WebP στο `assets/img/`, πάντα με `width`/`height`· τα πρωτότυπα μένουν στο `assets/`.
 - Μετά από αλλαγή σε κλάσεις Tailwind: `npm run build`.
 
@@ -34,4 +37,5 @@ python3 -m http.server 8000
 ## Σημειώσεις / εκκρεμότητες
 - Όταν οριστεί domain: απόλυτα URLs σε `og:image`, `canonical`, `og:url`, JSON-LD `url`/`image`.
 - Όλες οι φωτογραφίες (και του «Γιώργου») είναι AI — να αντικατασταθούν με αληθινές.
-- Τα νούμερα του calculator / «έως 60% λιγότερο νερό» δεν έχουν πηγή.
+- Calculator & «έως 60%»: ο πελάτης αποφάσισε να μείνουν· ενδεικτικά, με γεωπονική εξήγηση στο site.
+- Ενότητα «Φροντίδα βίλας» (#care) και «Μιλάτε απευθείας με τον Γιώργο»: να επιβεβαιωθεί με τον Γιώργο ότι τα προσφέρει (φωτο-αναφορά WhatsApp, πρόγραμμα επισκέψεων, εξυπηρέτηση στα αγγλικά).
