@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="el" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags (Greek Default — Ermionida, Argolida) -->
+  <title>OrgaCare — Βιολογική Φροντίδα Κήπων & Οικοπέδων | Ερμιονίδα Αργολίδας</title>
+  <meta name="description"
+    content="OrgaCare — Ο Γιώργος αναλαμβάνει βιολογική φροντίδα κήπων, καθαρισμό οικοπέδων, φρεζάρισμα εδάφους, κλάδεμα και επιτόπιο θρυμματισμό κλαδιών στην Ερμιονίδα Αργολίδας (Κρανίδι, Ερμιόνη, Πόρτο Χέλι). 0% χημικά & φυτοφάρμακα.">
+  <meta name="keywords"
+    content="OrgaCare, καθαρισμός οικοπέδων Ερμιονίδα, φροντίδα κήπων Πόρτο Χέλι, κλάδεμα ελιάς Ερμιόνη, θρυμματιστής κλαδιών Κρανίδι, φρεζάρισμα εδάφους Αργολίδα, βιολογική κηπουρική, αντιπυρικός καθαρισμός οικοπέδων, organic landscaping Porto Heli Ermionida">
+  <meta name="author" content="Γιώργος — OrgaCare">
+
+  <!-- Open Graph / WhatsApp / Viber / Facebook Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="el_GR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="OrgaCare — Βιολογική Φροντίδα Κήπων & Οικοπέδων στην Ερμιονίδα">
+  <meta property="og:description"
+    content="0% φυτοφάρμακα, 0% χημικά λιπάσματα. Καθαρισμός οικοπέδων, φρέζες, θρυμματιστής κλαδιών, κλάδεμα & συντήρηση κήπων σε Πόρτο Χέλι, Ερμιόνη, Κρανίδι & όλη την Ερμιονίδα.">
+  <meta property="og:image" content="assets/ancient_olive_hero.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Local Business Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LandscapingBusiness",
+      "name": "OrgaCare — Βιολογική Φροντίδα Κήπων & Οικοπέδων",
+      "description": "100% βιολογική φροντίδα κήπων, καθαρισμός οικοπέδων, φρεζάρισμα, κλάδεμα και επιτόπιος θρυμματισμός κλαδιών χωρίς χημικά και φυτοφάρμακα στην Ερμιονίδα Αργολίδας.",
+      "telephone": "+306947728664",
+      "areaServed": [
+        "Ερμιονίδα",
+        "Κρανίδι",
+        "Ερμιόνη",
+        "Πόρτο Χέλι",
+        "Κοιλάδα",
+        "Κόστα",
+        "Θερμησία",
+        "Δίδυμα",
+        "Αργολίδα"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Ερμιονίδα",
+        "addressRegion": "Αργολίδα",
+        "addressCountry": "GR"
+      }
+    }
+  </script>
+
+  <!-- Tailwind CSS v4 CDN -->
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+  <!-- Custom Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body class="bg-[#f7f4ee] organic-grain text-[#22150c] selection:bg-[#97c2a6] selection:text-[#0c1d0d] relative">
+
+  <!-- FLOATING NAVIGATION BAR -->
+  <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+    <nav class="glass-nav w-full px-4 sm:px-6 py-3.5 md:px-10 transition-all duration-300">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+
+      <!-- Logo Branding -->
+      <a href="#hero" class="flex items-center gap-2.5 group flex-shrink-0">
+        <img src="assets/orgacare_icon.png" alt="OrgaCare logo"
+          class="w-10 h-10 object-contain transition-transform duration-300 group-hover:scale-105">
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-wider text-[#0f2410] leading-tight">OrgaCare</span>
+          <span class="text-[9px] uppercase tracking-wider text-[#7c5c43] font-bold lang-el whitespace-nowrap">Ερμιονίδα • Βιολογική Φροντίδα</span>
+          <span class="text-[9px] uppercase tracking-wider text-[#7c5c43] font-bold lang-en hidden whitespace-nowrap">Ermionida • Organic Care</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="hidden xl:flex items-center gap-5 2xl:gap-7 font-medium text-[13px] text-[#402b1c]/90 whitespace-nowrap">
+        <li>
+          <a href="#services" class="hover:text-[#1b381c] transition-colors relative py-2 underline-natural">
+            <span class="lang-el">Υπηρεσίες</span>
+            <span class="lang-en hidden">Services</span>
+          </a>
+        </li>
+        <li>
+          <a href="#equipment" class="hover:text-[#1b381c] transition-colors relative py-2 underline-natural">
+            <span class="lang-el">Εξοπλισμός</span>
+            <span class="lang-en hidden">Equipment</span>
+          </a>
+        </li>
+        <li>
+          <a href="#eco-cycle" class="hover:text-[#1b381c] transition-colors relative py-2 underline-natural">
+            <span class="lang-el">Κύκλος Φύσης</span>
+            <span class="lang-en hidden">Eco-Cycle</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="hover:text-[#1b381c] transition-colors relative py-2 underline-natural">
+            <span class="lang-el">Ο Γιώργος</span>
+            <span class="lang-en hidden">George</span>
+          </a>
+        </li>
+        <li>
+          <a href="#faq" class="hover:text-[#1b381c] transition-colors relative py-2 underline-natural">
+            <span class="lang-el">Ερωτήσεις</span>
+            <span class="lang-en hidden">FAQ</span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="hover:text-[#1b381c] transition-colors relative py-2 underline-natural">
+            <span class="lang-el">Επικοινωνία</span>
+            <span class="lang-en hidden">Contact</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Right Controls: Language Switcher (always visible) + Desktop CTAs + Mobile Hamburger -->
+      <div class="flex items-center gap-2.5 sm:gap-3 flex-shrink-0">
+
+        <!-- Language Capsule Toggle (Visible on ALL screen sizes) -->
+        <div
+          class="flex items-center bg-[#f0eae1] p-1 rounded-full border border-[#402b1c]/10 text-[10px] font-black tracking-wider shadow-inner select-none">
+          <button id="lang-btn-el"
+            class="px-2.5 py-1 rounded-full transition-all duration-300 focus:outline-none bg-[#1b381c] text-[#f9f7f4] cursor-pointer">ΕΛ</button>
+          <button id="lang-btn-en"
+            class="px-2.5 py-1 rounded-full transition-all duration-300 focus:outline-none text-[#402b1c]/65 hover:text-[#1b381c] cursor-pointer">EN</button>
+        </div>
+
+        <a href="tel:+306947728664"
+          class="hidden sm:flex items-center gap-2 text-xs font-bold text-[#1b381c] hover:text-[#2c592e] transition-colors whitespace-nowrap">
+          <span class="w-8 h-8 rounded-full bg-[#93bfa3]/25 flex items-center justify-center flex-shrink-0">
+            <i class="ph-bold ph-phone text-sm"></i>
+          </span>
+          <span class="hidden md:inline">694 772 8664</span>
+        </a>
+
+        <a href="#contact"
+          class="hidden sm:inline-flex btn-primary px-4 py-2.5 rounded-xl text-[11px] font-bold uppercase tracking-wider transition-all whitespace-nowrap">
+          <span class="lang-el">Δωρεάν Εκτίμηση</span>
+          <span class="lang-en hidden">Free Estimate</span>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="menu-btn"
+          class="xl:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 text-[#0f2410] focus:outline-none"
+          aria-label="Άνοιγμα Μενού">
+          <span class="w-6 h-0.5 bg-current rounded transition-transform duration-300 origin-center" id="nav-line-1"></span>
+          <span class="w-6 h-0.5 bg-current rounded transition-opacity duration-300" id="nav-line-2"></span>
+          <span class="w-6 h-0.5 bg-current rounded transition-transform duration-300 origin-center" id="nav-line-3"></span>
+        </button>
+
+      </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer Overlay Menu -->
+    <div id="mobile-menu"
+      class="fixed inset-0 top-[72px] bg-[#f9f7f4]/98 backdrop-blur-lg z-40 transform translate-x-full transition-transform duration-500 ease-in-out xl:hidden flex flex-col p-8 justify-between border-t border-[#402b1c]/5 overflow-y-auto">
+      <ul class="flex flex-col gap-5 font-display font-bold text-2xl text-[#0f2410]">
+        <li>
+          <a href="#services" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Υπηρεσίες</span>
+            <span class="lang-en hidden">Services</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#equipment" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Εξοπλισμός & Φιλοσοφία</span>
+            <span class="lang-en hidden">Equipment & Organic</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#eco-cycle" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Ο Κύκλος της Φύσης</span>
+            <span class="lang-en hidden">The Eco-Cycle</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#calculator" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Οικολογικό Αποτύπωμα</span>
+            <span class="lang-en hidden">Green Impact</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Ο Γιώργος</span>
+            <span class="lang-en hidden">About George</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#faq" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Συχνές Ερωτήσεις</span>
+            <span class="lang-en hidden">FAQ</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="mobile-link flex items-center justify-between py-1">
+            <span class="lang-el">Επικοινωνία</span>
+            <span class="lang-en hidden">Contact</span>
+            <i class="ph ph-arrow-right text-lg text-[#93bfa3]"></i>
+          </a>
+        </li>
+      </ul>
+
+      <div class="flex flex-col gap-4 border-t border-[#402b1c]/10 pt-6 mt-6 pb-16">
+        <div
+          class="flex items-center justify-between bg-[#f0eae1] p-1 rounded-full border border-[#402b1c]/10 text-xs font-black tracking-wider shadow-inner select-none w-full max-w-[200px] mx-auto">
+          <button id="mobile-lang-btn-el"
+            class="flex-1 py-2 text-center rounded-full transition-all duration-300 focus:outline-none bg-[#1b381c] text-[#f9f7f4] cursor-pointer">ΕΛ</button>
+          <button id="mobile-lang-btn-en"
+            class="flex-1 py-2 text-center rounded-full transition-all duration-300 focus:outline-none text-[#402b1c]/65 hover:text-[#1b381c] cursor-pointer">EN</button>
+        </div>
+
+        <a href="tel:+306947728664" class="flex items-center justify-center gap-3 text-lg font-bold text-[#1b381c]">
+          <i class="ph-bold ph-phone"></i>
+          +30 694 772 8664
+        </a>
+        <a href="#contact"
+          class="mobile-link btn-primary w-full py-4 rounded-xl text-center font-bold uppercase tracking-wider text-sm shadow-md">
+          <span class="lang-el">Ζητήστε Δωρεάν Εκτίμηση</span>
+          <span class="lang-en hidden">Request Free Estimate</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CINEMATIC LUXURY HERO SECTION -->
+  <section id="hero" class="relative pt-28 pb-16 sm:pt-32 lg:pt-36 lg:pb-24 px-6 md:px-12 xl:px-20 overflow-hidden bg-[#0c1d0d] text-[#f7f4ee]">
+
+    <!-- Full-Bleed Atmospheric Olive Grove Backdrop -->
+    <div class="absolute inset-0 z-0 pointer-events-none">
+      <img src="assets/olive_grove_bg.png" alt="Ελαιώνας Ερμιονίδας Αργολίδας"
+        class="w-full h-full object-cover opacity-40 bg-nature-parallax">
+      <div class="absolute inset-0 bg-gradient-to-br from-[#0c1d0d]/95 via-[#122913]/82 to-[#0c1d0d]/88"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#0c1d0d] via-transparent to-[#0c1d0d]/40"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto w-full relative z-10 flex flex-col gap-12">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Text Copy Block (7 Cols) -->
+        <div class="lg:col-span-7 flex flex-col gap-6 text-left">
+
+          <!-- Location & Organic Pill Tag -->
+          <div class="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md border border-[#c9a55c]/40 px-4 py-1.5 rounded-full w-fit">
+            <span class="w-2 h-2 rounded-full bg-[#c9a55c] animate-pulse"></span>
+            <span class="text-[11px] uppercase tracking-widest font-extrabold text-[#f7f4ee] lang-el">
+              Ερμιονίδα Αργολίδας • 100% Βιολογική Σχολή
+            </span>
+            <span class="text-[11px] uppercase tracking-widest font-extrabold text-[#f7f4ee] lang-en hidden">
+              Ermionida, Argolida • 100% Organic Care
+            </span>
+          </div>
+
+          <!-- Main Title Heading -->
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-[3.35rem] text-white leading-[1.1] tracking-tight">
+            <span class="lang-el">Φροντίζουμε τον κήπο και το οικόπεδό σας <br class="hidden sm:inline"></span>
+            <span class="lang-en hidden">Caring for your garden and land <br class="hidden sm:inline"></span>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#e4c680] via-[#c9a55c] to-[#97c2a6]">
+              <span class="lang-el">όπως η ίδια η φύση.</span>
+              <span class="lang-en hidden">the way nature intended.</span>
+            </span>
+          </h1>
+
+          <!-- Authentic Subheading -->
+          <p class="text-base sm:text-lg text-[#f7f4ee]/85 leading-relaxed max-w-xl">
+            <span class="lang-el">
+              Είμαι ο <strong class="text-white font-semibold">Γιώργος (OrgaCare)</strong>. Δουλεύω αποκλειστικά με τη
+              <strong class="text-[#e4c680] font-semibold">βιολογική σχολή — χωρίς σταγόνα φυτοφάρμακα ή χημικά λιπάσματα</strong>.
+              Με επαγγελματικό θρυμματιστή κλαδιών, φρέζες και πλήρη εξοπλισμό, αναλαμβάνω κήπους, βίλες, ελαιώνες και οικόπεδα σε όλη την Ερμιονίδα.
+            </span>
+            <span class="lang-en hidden">
+              I'm <strong class="text-white font-semibold">George (OrgaCare)</strong>. I follow a strict
+              <strong class="text-[#e4c680] font-semibold">100% organic approach — zero chemical pesticides, zero synthetic fertilizers</strong>.
+              Equipped with an industrial wood chipper, rotary tillers, and full professional tools, I care for gardens, villas, olive groves, and plots across Ermionida.
+            </span>
+          </p>
+
+          <!-- Dual High-Conversion CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 mt-1">
+            <a href="#contact"
+              class="btn-gold px-7 py-4 rounded-2xl text-center font-extrabold uppercase tracking-wider text-xs sm:text-sm flex items-center justify-center gap-2 whitespace-nowrap shadow-lg">
+              <i class="ph-bold ph-calendar-check text-base"></i>
+              <span class="lang-el">Δωρεάν Εκτίμηση Χώρου</span>
+              <span class="lang-en hidden">Request Free Estimate</span>
+            </a>
+            <a href="https://wa.me/306947728664" target="_blank" rel="noopener noreferrer"
+              class="wa-dynamic-link btn-whatsapp px-7 py-4 rounded-2xl text-center font-bold uppercase tracking-wider text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg whitespace-nowrap">
+              <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+              <span class="lang-el">Στείλε Φωτογραφία στο WhatsApp</span>
+              <span class="lang-en hidden">Send Photo on WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Service Regions Quick Pill List -->
+          <p class="text-xs text-[#97c2a6] font-semibold flex items-center gap-2 flex-wrap">
+            <i class="ph-bold ph-map-pin text-[#c9a55c]"></i>
+            <span class="lang-el">Εξυπηρέτηση σε: Κρανίδι • Ερμιόνη • Πόρτο Χέλι • Κοιλάδα • Κόστα • Θερμησία • Δίδυμα</span>
+            <span class="lang-en hidden">Serving: Kranidi • Ermioni • Porto Heli • Koilada • Kosta • Thermisia • Didyma</span>
+          </p>
+
+        </div>
+
+        <!-- Architectural Visual Feature Card (5 Cols) -->
+        <div class="lg:col-span-5 flex flex-col items-center justify-center lg:justify-end">
+          <div class="w-full max-w-[420px] flex flex-col gap-4">
+
+            <!-- Framed Olive Card -->
+            <div class="relative w-full aspect-[4/5] sm:aspect-square lg:aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl border border-[#c9a55c]/40 bg-[#173318] group">
+
+              <div class="absolute inset-0 bg-gradient-to-t from-[#0c1d0d]/95 via-[#0c1d0d]/25 to-transparent z-10"></div>
+
+              <div class="absolute inset-0 flex flex-col justify-between p-7 text-white z-20">
+                <div class="flex items-center gap-2 bg-[#0c1d0d]/60 backdrop-blur-md border border-[#c9a55c]/40 px-3.5 py-1.5 rounded-full w-fit">
+                  <i class="ph-bold ph-leaf text-[#c9a55c]"></i>
+                  <span class="text-[10px] uppercase tracking-widest font-bold lang-el">Μόνο ό,τι δίνει η φύση</span>
+                  <span class="text-[10px] uppercase tracking-widest font-bold lang-en hidden">Only What Nature Gives</span>
+                </div>
+
+                <div class="flex flex-col gap-2">
+                  <span class="text-xs uppercase tracking-widest text-[#c9a55c] font-bold lang-el">Ερμιονίδα Αργολίδας</span>
+                  <span class="text-xs uppercase tracking-widest text-[#c9a55c] font-bold lang-en hidden">Ermionida, Argolida</span>
+                  <h2 class="font-display font-bold text-2xl leading-snug lang-el">Ανάπλαση Ελαιώνων, Κήπων & Οικοπέδων</h2>
+                  <h2 class="font-display font-bold text-2xl leading-snug lang-en hidden">Olive Grove, Garden & Plot Restoration</h2>
+                  <p class="text-xs text-white/85 leading-relaxed lang-el">
+                    Επιτόπιος θρυμματισμός κλαδιών, φρεζάρισμα και φυσική εδαφοκάλυψη που μειώνει τις ανάγκες ποτίσματος έως 60%.
+                  </p>
+                  <p class="text-xs text-white/85 leading-relaxed lang-en hidden">
+                    On-site wood chipping, rotary tilling, and organic mulching that cuts summer irrigation needs by up to 60%.
+                  </p>
+                </div>
+              </div>
+
+              <img src="assets/ancient_olive_hero.png" alt="Αιωνόβια ελιά στην Αργολίδα"
+                class="absolute inset-0 w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-[1.5s] z-0">
+            </div>
+
+            <!-- Dark Glass Zero-Waste Highlight Bar (Zero overlap!) -->
+            <div class="dark-glass-card p-4 sm:p-5 rounded-2xl flex items-center gap-4 w-full border border-[#c9a55c]/30">
+              <div class="w-11 h-11 rounded-xl bg-[#c9a55c]/20 flex items-center justify-center text-[#e4c680] flex-shrink-0">
+                <i class="ph-bold ph-recycle text-2xl"></i>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-[#e4c680] lang-el">Χωρίς Καύση & Σκουπίδια</span>
+                <span class="text-xs font-extrabold uppercase tracking-wider text-[#e4c680] lang-en hidden">Zero Burning & Waste</span>
+                <span class="text-xs text-white/80 leading-snug mt-0.5 lang-el">Κάθε κλαδί θρυμματίζεται επιτόπου και επιστρέφει θρεπτικό στο χώμα.</span>
+                <span class="text-xs text-white/80 leading-snug mt-0.5 lang-en hidden">Every branch is chipped on-site and returned to nourish your roots.</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Luxury Trust Metrics Ribbon -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-8 border-t border-white/15">
+        <div class="flex items-center gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-white/10 text-[#e4c680] flex items-center justify-center flex-shrink-0"><i class="ph-bold ph-prohibit text-xl"></i></span>
+          <div>
+            <div class="font-display font-extrabold text-xl text-white">0%</div>
+            <div class="text-[11px] text-white/75 font-medium lang-el">Φυτοφάρμακα & Χημικά</div>
+            <div class="text-[11px] text-white/75 font-medium lang-en hidden">Chemicals & Sprays</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-white/10 text-[#97c2a6] flex items-center justify-center flex-shrink-0"><i class="ph-bold ph-recycle text-xl"></i></span>
+          <div>
+            <div class="font-display font-extrabold text-xl text-white">100%</div>
+            <div class="text-[11px] text-white/75 font-medium lang-el">Μηδενικά Απόβλητα</div>
+            <div class="text-[11px] text-white/75 font-medium lang-en hidden">Zero-Waste Mulch</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-white/10 text-[#e4c680] flex items-center justify-center flex-shrink-0"><i class="ph-bold ph-gear-six text-xl"></i></span>
+          <div>
+            <div class="font-display font-extrabold text-lg text-white lang-el">Πλήρης Εξοπλισμός</div>
+            <div class="font-display font-extrabold text-lg text-white lang-en hidden">Full Machinery</div>
+            <div class="text-[11px] text-white/75 font-medium lang-el">Θρυμματιστής & Φρέζες</div>
+            <div class="text-[11px] text-white/75 font-medium lang-en hidden">Wood Chipper & Tillers</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3.5">
+          <span class="w-10 h-10 rounded-xl bg-white/10 text-[#97c2a6] flex items-center justify-center flex-shrink-0"><i class="ph-bold ph-house-line text-xl"></i></span>
+          <div>
+            <div class="font-display font-extrabold text-lg text-white lang-el">Κήποι & Οικόπεδα</div>
+            <div class="font-display font-extrabold text-lg text-white lang-en hidden">Gardens & Plots</div>
+            <div class="text-[11px] text-white/75 font-medium lang-el">Σε όλη την Ερμιονίδα</div>
+            <div class="text-[11px] text-white/75 font-medium lang-en hidden">Across All Ermionida</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION (6 COMPLETE SERVICES FOR GARDENS & PLOTS) -->
+  <section id="services" class="scroll-mt-20 py-24 px-6 md:px-12 xl:px-20 max-w-7xl mx-auto">
+    <div class="flex flex-col gap-14 reveal">
+
+      <!-- Section Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="flex flex-col gap-3 text-left max-w-2xl">
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Οι Υπηρεσίες μας στην Ερμιονίδα</span>
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Our Services in Ermionida</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0f2410] leading-tight">
+            <span class="lang-el">Ολοκληρωμένη Βιολογική Φροντίδα για <span class="text-[#2c592e]">Οικόπεδα & Κήπους</span></span>
+            <span class="lang-en hidden">Complete Organic Care for <span class="text-[#2c592e]">Plots & Gardens</span></span>
+          </h2>
+        </div>
+        <p class="text-sm text-[#402b1c]/85 max-w-sm md:text-right">
+          <span class="lang-el">Από ακαθάριστα οικόπεδα και ελαιώνες έως απαιτητικούς κήπους εξοχικών και μποστάνια — πάντα με 0% χημικά.</span>
+          <span class="lang-en hidden">From overgrown plots and olive groves to private holiday villas and vegetable gardens — always 100% chemical-free.</span>
+        </p>
+      </div>
+
+      <!-- Services 6-Card Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+
+        <!-- Card 1: Plot Clearing & Fire Safety -->
+        <div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between gap-7 group">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-[#1b381c]/5 text-[#1b381c] flex items-center justify-center group-hover:bg-[#1b381c] group-hover:text-[#f9f7f4] transition-all duration-300 shadow-sm">
+                <i class="ph-bold ph-shield-check text-2xl"></i>
+              </div>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-el">ΟΙΚΟΠΕΔΑ</span>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-en hidden">PLOTS</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-el">
+                Καθαρισμός Οικοπέδων & Αντιπυρική Προστασία</h3>
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-en hidden">
+                Plot Clearing & Fire Prevention</h3>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Επιμελής καθαρισμός οικοπέδων και κτημάτων από ξερά χόρτα, βάτα και υποβλάστηση με επαγγελματικά χορτοκοπτικά. Προστασία από πυρκαγιές χωρίς ραντίσματα με ζιζανιοκτόνα.
+              </p>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Thorough clearing of overgrown plots, dry weeds, and brush for summer fire safety compliance — using mechanical brush cutters, never toxic herbicides.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/80 border-t border-[#402b1c]/5 pt-5">
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Αντιπυρικός καθαρισμός οικοπέδων</span><span class="lang-en hidden">Wildfire-prevention plot clearing</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Απομάκρυνση βάτων & πυκνής βλάστησης</span><span class="lang-en hidden">Dense underbrush & bramble removal</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Σεβασμός σε άγρια βότανα & μέλισσες</span><span class="lang-en hidden">Respects wild herbs & pollinators</span></li>
+            </ul>
+          </div>
+
+          <button onclick="scrollToContact(1)"
+            class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1b381c] group-hover:text-[#b08d4a] transition-colors cursor-pointer w-fit">
+            <span class="lang-el">Ζητήστε Εκτίμηση</span>
+            <span class="lang-en hidden">Request Estimate</span>
+            <i class="ph-bold ph-arrow-up-right transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+          </button>
+        </div>
+
+        <!-- Card 2: Rotary Tilling & Soil Prep (ΦΡΕΖΑΡΙΣΜΑ) -->
+        <div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between gap-7 group">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-[#1b381c]/5 text-[#1b381c] flex items-center justify-center group-hover:bg-[#1b381c] group-hover:text-[#f9f7f4] transition-all duration-300 shadow-sm">
+                <i class="ph-bold ph-plant text-2xl"></i>
+              </div>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-el">ΦΡΕΖΕΣ</span>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-en hidden">TILLING</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-el">
+                Φρεζάρισμα & Προετοιμασία Εδάφους</h3>
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-en hidden">
+                Rotary Tilling & Organic Soil Prep</h3>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Επαγγελματικό φρεζάρισμα για αερισμό του εδάφους, προετοιμασία για μποστάνι, λαχανόκηπο ή νέες φυτεύσεις. Ενσωμάτωση φυσικού κομπόστ και οργανικής ύλης για ζωντανό χώμα.
+              </p>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Professional rotary tilling to aerate compacted soil, prepare vegetable gardens and planting beds, and blend in natural organic compost without synthetic chemicals.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/80 border-t border-[#402b1c]/5 pt-5">
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Ιδανικό για λαχανόκηπους & μποστάνια</span><span class="lang-en hidden">Ideal for organic vegetable beds</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Αερισμός & αφράτεμα σκληρού εδάφους</span><span class="lang-en hidden">Deep aeration of compacted soil</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Ενσωμάτωση φυσικού κομπόστ & κοπριάς</span><span class="lang-en hidden">Natural compost & organic enrichment</span></li>
+            </ul>
+          </div>
+
+          <button onclick="scrollToContact(2)"
+            class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1b381c] group-hover:text-[#b08d4a] transition-colors cursor-pointer w-fit">
+            <span class="lang-el">Ζητήστε Εκτίμηση</span>
+            <span class="lang-en hidden">Request Estimate</span>
+            <i class="ph-bold ph-arrow-up-right transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+          </button>
+        </div>
+
+        <!-- Card 3: On-Site Wood Chipping (ΘΡΥΜΜΑΤΙΣΤΗΣ) -->
+        <div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between gap-7 group">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-[#1b381c]/5 text-[#1b381c] flex items-center justify-center group-hover:bg-[#1b381c] group-hover:text-[#f9f7f4] transition-all duration-300 shadow-sm">
+                <i class="ph-bold ph-recycle text-2xl"></i>
+              </div>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-el">ΘΡΥΜΜΑΤΙΣΤΗΣ</span>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-en hidden">CHIPPER</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-el">
+                Επιτόπιος Θρυμματισμός Κλαδιών</h3>
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-en hidden">
+                On-Site Wood Chipping</h3>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Έχετε σωρούς από κλαδέματα; Ερχόμαστε με τον θρυμματιστή μας και τα μετατρέπουμε σε φυσικό θρύμμα ξύλου (mulch) που προστατεύει τις ρίζες από τη ζέστη και κρατά την υγρασία.
+              </p>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Have piles of pruned branches? We bring our wood chipper directly to your property, turning waste into nutrient-rich mulch that shields roots from summer heat.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/80 border-t border-[#402b1c]/5 pt-5">
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Χωρίς καύση — απόλυτη ασφάλεια</span><span class="lang-en hidden">Zero open burning — 100% fire safe</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Γλιτώνετε έξοδα φορτηγών αποκομιδής</span><span class="lang-en hidden">Eliminates haulage & disposal costs</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Φυσικό λίπασμα & εξοικονόμηση νερού</span><span class="lang-en hidden">Natural mulch & up to 60% water savings</span></li>
+            </ul>
+          </div>
+
+          <button onclick="scrollToContact(3)"
+            class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1b381c] group-hover:text-[#b08d4a] transition-colors cursor-pointer w-fit">
+            <span class="lang-el">Ζητήστε Εκτίμηση</span>
+            <span class="lang-en hidden">Request Estimate</span>
+            <i class="ph-bold ph-arrow-up-right transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+          </button>
+        </div>
+
+        <!-- Card 4: Tree Pruning & Care -->
+        <div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between gap-7 group">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-[#1b381c]/5 text-[#1b381c] flex items-center justify-center group-hover:bg-[#1b381c] group-hover:text-[#f9f7f4] transition-all duration-300 shadow-sm">
+                <i class="ph-bold ph-tree text-2xl"></i>
+              </div>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-el">ΚΛΑΔΕΜΑ</span>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-en hidden">PRUNING</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-el">
+                Κλάδεμα Ελαιώνων & Δέντρων</h3>
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-en hidden">
+                Olive Grove & Tree Pruning</h3>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Σωστό, μερακλίδικο κλάδεμα ελιών, εσπεριδοειδών, οπωροφόρων και καλλωπιστικών δέντρων. Εξισορροπούμε φως, αέρα και υγεία του δέντρου για πλούσια καρποφορία.
+              </p>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Expert structural pruning for olive groves, citrus, fruit orchards, and ornamental trees. Balancing sunlight, airflow, and biological vigor for healthy growth.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/80 border-t border-[#402b1c]/5 pt-5">
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Αναζωογόνηση & κλάδεμα ελαιώνων</span><span class="lang-en hidden">Olive grove rejuvenation & care</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Κλάδεμα καρποφορίας εσπεριδοειδών</span><span class="lang-en hidden">Citrus & fruit orchard pruning</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Υγειονομικό κλάδεμα & αραίωση κόμης</span><span class="lang-en hidden">Sanitary & wind-safe crown thinning</span></li>
+            </ul>
+          </div>
+
+          <button onclick="scrollToContact(4)"
+            class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1b381c] group-hover:text-[#b08d4a] transition-colors cursor-pointer w-fit">
+            <span class="lang-el">Ζητήστε Εκτίμηση</span>
+            <span class="lang-en hidden">Request Estimate</span>
+            <i class="ph-bold ph-arrow-up-right transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+          </button>
+        </div>
+
+        <!-- Card 5: Native Planting & Mediterranean Gardens -->
+        <div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between gap-7 group">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-[#1b381c]/5 text-[#1b381c] flex items-center justify-center group-hover:bg-[#1b381c] group-hover:text-[#f9f7f4] transition-all duration-300 shadow-sm">
+                <i class="ph-bold ph-potted-plant text-2xl"></i>
+              </div>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-el">ΦΥΤΕΥΣΗ</span>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-en hidden">PLANTING</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-el">
+                Φύτευση & Μεσογειακοί Κήποι</h3>
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-en hidden">
+                Native Planting & Mediterranean Gardens</h3>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Επιλογή και φύτευση ενδημικών δέντρων, αρωματικών φυτών και ανθεκτικών θάμνων που αγαπούν το κλίμα της Ερμιονίδας, με φυσική ενίσχυση ρίζας και χαμηλές ανάγκες νερού.
+              </p>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Planting resilient native trees, Mediterranean herbs, and drought-tolerant shrubs suited to Ermionida's climate, using only organic root enrichment.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/80 border-t border-[#402b1c]/5 pt-5">
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Φυτά ανθεκτικά στην ξηρασία & τον αέρα</span><span class="lang-en hidden">Drought & wind-resilient native species</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Προετοιμασία πετρώδους/αργιλώδους γης</span><span class="lang-en hidden">Rocky & clay soil root-bed preparation</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">100% βιολογική λίπανση & κομπόστ</span><span class="lang-en hidden">100% organic compost & natural nutrients</span></li>
+            </ul>
+          </div>
+
+          <button onclick="scrollToContact(5)"
+            class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1b381c] group-hover:text-[#b08d4a] transition-colors cursor-pointer w-fit">
+            <span class="lang-el">Ζητήστε Εκτίμηση</span>
+            <span class="lang-en hidden">Request Estimate</span>
+            <i class="ph-bold ph-arrow-up-right transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+          </button>
+        </div>
+
+        <!-- Card 6: Year-Round Garden & Villa Maintenance -->
+        <div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between gap-7 group">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <div class="w-14 h-14 rounded-2xl bg-[#1b381c]/5 text-[#1b381c] flex items-center justify-center group-hover:bg-[#1b381c] group-hover:text-[#f9f7f4] transition-all duration-300 shadow-sm">
+                <i class="ph-bold ph-sun-horizon text-2xl"></i>
+              </div>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-el">ΣΥΝΤΗΡΗΣΗ</span>
+              <span class="text-[10px] font-black tracking-widest text-[#7c5c43] uppercase bg-[#7c5c43]/10 px-3 py-1 rounded-full lang-en hidden">MAINTENANCE</span>
+            </div>
+
+            <div class="flex flex-col gap-2.5">
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-el">
+                Τακτική Συντήρηση Κήπων & Εξοχικών</h3>
+              <h3 class="font-display font-bold text-xl text-[#0f2410] group-hover:text-[#2c592e] transition-colors lang-en hidden">
+                Year-Round Garden & Villa Care</h3>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Ξέγνοιαστη, υπεύθυνη φροντίδα όλο τον χρόνο για κατοικίες, εξοχικά και βίλες (Πόρτο Χέλι, Ερμιόνη, Κρανίδι). Απολαμβάνετε έναν ζωντανό κήπο ακόμα κι όταν λείπετε.
+              </p>
+              <p class="text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Dependable seasonal and year-round organic care for private homes and holiday villas in Porto Heli, Ermioni, and Kranidi — even while you are away.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/80 border-t border-[#402b1c]/5 pt-5">
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Μηχανικό βοτάνισμα — ποτέ χημικά</span><span class="lang-en hidden">Manual & mechanical weeding — no sprays</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Έλεγχος & ρύθμιση αυτόματου ποτίσματος</span><span class="lang-en hidden">Drip irrigation check & tuning</span></li>
+              <li class="flex items-center gap-2"><i class="ph-bold ph-check text-[#2c592e]"></i><span class="lang-el">Εποχιακή ετοιμασία κήπου πριν το καλοκαίρι</span><span class="lang-en hidden">Pre-summer & seasonal estate prep</span></li>
+            </ul>
+          </div>
+
+          <button onclick="scrollToContact(6)"
+            class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-[#1b381c] group-hover:text-[#b08d4a] transition-colors cursor-pointer w-fit">
+            <span class="lang-el">Ζητήστε Εκτίμηση</span>
+            <span class="lang-en hidden">Request Estimate</span>
+            <i class="ph-bold ph-arrow-up-right transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL VISUAL SHOWCASE STRIP (Ready to swap with George's real photos anytime) -->
+  <section class="pb-20 px-6 md:px-12 xl:px-20 max-w-7xl mx-auto reveal">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Visual 1: Organic Gardens -->
+      <div class="relative aspect-[16/11] rounded-3xl overflow-hidden shadow-lg group border border-[#402b1c]/10">
+        <img src="assets/garden_cultivation_bg.jpg" alt="Βιολογικοί Κήποι Ερμιονίδας" loading="lazy" decoding="async"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0c1d0d]/90 via-[#0c1d0d]/25 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 right-5 text-white">
+          <span class="text-[10px] uppercase tracking-widest font-extrabold text-[#e4c680] lang-el">01 • Κήποι & Βίλες</span>
+          <span class="text-[10px] uppercase tracking-widest font-extrabold text-[#e4c680] lang-en hidden">01 • Gardens & Villas</span>
+          <h3 class="font-display font-bold text-lg leading-snug mt-0.5 lang-el">Ζωντανοί Κήποι Χωρίς Χημικά</h3>
+          <h3 class="font-display font-bold text-lg leading-snug mt-0.5 lang-en hidden">Living Chemical-Free Gardens</h3>
+        </div>
+      </div>
+
+      <!-- Visual 2: Rich Organic Soil & Tilling -->
+      <div class="relative aspect-[16/11] rounded-3xl overflow-hidden shadow-lg group border border-[#402b1c]/10">
+        <img src="assets/rich_soil_seedling_bg.jpg" alt="Φρεζάρισμα και Ζωντανό Έδαφος" loading="lazy" decoding="async"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0c1d0d]/90 via-[#0c1d0d]/25 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 right-5 text-white">
+          <span class="text-[10px] uppercase tracking-widest font-extrabold text-[#e4c680] lang-el">02 • Φρέζες & Θρέψη</span>
+          <span class="text-[10px] uppercase tracking-widest font-extrabold text-[#e4c680] lang-en hidden">02 • Tilling & Humus</span>
+          <h3 class="font-display font-bold text-lg leading-snug mt-0.5 lang-el">Φρεζάρισμα & Φυσική Εδαφοκάλυψη</h3>
+          <h3 class="font-display font-bold text-lg leading-snug mt-0.5 lang-en hidden">Rotary Tilling & Organic Mulch</h3>
+        </div>
+      </div>
+
+      <!-- Visual 3: Plots & Olive Groves -->
+      <div class="relative aspect-[16/11] rounded-3xl overflow-hidden shadow-lg group border border-[#402b1c]/10">
+        <img src="assets/earth_crops_bg.jpg" alt="Οικόπεδα και Ελαιώνες Ερμιονίδας" loading="lazy" decoding="async"
+          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0c1d0d]/90 via-[#0c1d0d]/25 to-transparent"></div>
+        <div class="absolute bottom-5 left-5 right-5 text-white">
+          <span class="text-[10px] uppercase tracking-widest font-extrabold text-[#e4c680] lang-el">03 • Οικόπεδα & Ελαιώνες</span>
+          <span class="text-[10px] uppercase tracking-widest font-extrabold text-[#e4c680] lang-en hidden">03 • Plots & Olive Groves</span>
+          <h3 class="font-display font-bold text-lg leading-snug mt-0.5 lang-el">Καθαρά Οικόπεδα σε Όλη την Ερμιονίδα</h3>
+          <h3 class="font-display font-bold text-lg leading-snug mt-0.5 lang-en hidden">Fire-Safe Plots Across Ermionida</h3>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEW SECTION: ORGANIC MANIFESTO, EQUIPMENT & 3-STEP PROCESS -->
+  <section id="equipment" class="scroll-mt-20 py-24 px-6 md:px-12 bg-[#ece4d8] organic-grain border-y border-[#402b1c]/10 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto flex flex-col gap-16 relative z-10 reveal">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+
+        <!-- Left (5 Cols): 100% Organic School Promise -->
+        <div class="lg:col-span-5 bg-[#1b381c] text-[#f9f7f4] p-8 sm:p-10 rounded-[2.5rem] shadow-2xl flex flex-col justify-between gap-8 relative overflow-hidden">
+          <div class="absolute -bottom-8 -right-8 text-white/5 pointer-events-none">
+            <i class="ph-fill ph-leaf text-[11rem]"></i>
+          </div>
+
+          <div class="flex flex-col gap-4 relative z-10">
+            <span class="text-xs uppercase tracking-widest font-extrabold text-[#c5a059] lang-el">Η Υπόσχεση του Γιώργου</span>
+            <span class="text-xs uppercase tracking-widest font-extrabold text-[#c5a059] lang-en hidden">George's Organic Promise</span>
+
+            <h2 class="font-display font-extrabold text-3xl leading-tight">
+              <span class="lang-el">Βιολογική Σχολή:<br><span class="text-[#93bfa3]">Μόνο ό,τι δίνει η φύση</span></span>
+              <span class="lang-en hidden">Organic Philosophy:<br><span class="text-[#93bfa3]">Only What Nature Gives</span></span>
+            </h2>
+
+            <p class="text-sm text-[#f9f7f4]/85 leading-relaxed lang-el">
+              Δεν ψεκάζουμε με φυτοφάρμακα και δεν ρίχνουμε χημικά λιπάσματα. Πιστεύουμε ότι ένα υγιές, ζωντανό χώμα προστατεύει μόνο του τα φυτά — και κρατά ασφαλή την οικογένειά σας.
+            </p>
+            <p class="text-sm text-[#f9f7f4]/85 leading-relaxed lang-en hidden">
+              We never spray chemical pesticides and never use synthetic fertilizers. Living, nourished soil naturally protects your plants — and keeps your family safe.
+            </p>
+          </div>
+
+          <ul class="flex flex-col gap-3.5 text-sm relative z-10 border-t border-white/10 pt-6">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-[#93bfa3]/20 text-[#93bfa3] flex items-center justify-center flex-shrink-0 mt-0.5"><i class="ph-bold ph-prohibit text-xs"></i></span>
+              <span class="lang-el"><strong>0% Ζιζανιοκτόνα & Φυτοφάρμακα</strong> — ποτέ χημικοί ψεκασμοί</span>
+              <span class="lang-en hidden"><strong>0% Herbicides & Pesticides</strong> — never chemical spraying</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-[#93bfa3]/20 text-[#93bfa3] flex items-center justify-center flex-shrink-0 mt-0.5"><i class="ph-bold ph-prohibit text-xs"></i></span>
+              <span class="lang-el"><strong>0% Χημικά Λιπάσματα</strong> — μόνο κομπόστ, θρύμμα & φυσική θρέψη</span>
+              <span class="lang-en hidden"><strong>0% Synthetic Fertilizers</strong> — only compost, woodchips & natural humus</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-[#93bfa3]/20 text-[#93bfa3] flex items-center justify-center flex-shrink-0 mt-0.5"><i class="ph-bold ph-paw-print text-xs"></i></span>
+              <span class="lang-el"><strong>100% Ασφαλές</strong> για παιδιά, κατοικίδια, μέλισσες & νερό</span>
+              <span class="lang-en hidden"><strong>100% Safe</strong> for children, pets, bees & groundwater</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right (7 Cols): Professional Equipment Showcase -->
+        <div class="lg:col-span-7 flex flex-col justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Πλήρης Επαγγελματικός Εξοπλισμός</span>
+            <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Full Professional Equipment</span>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-[#0f2410]">
+              <span class="lang-el">Ερχόμαστε πλήρως εξοπλισμένοι για κάθε μέγεθος δουλειάς</span>
+              <span class="lang-en hidden">Fully equipped for every garden or plot size</span>
+            </h3>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#1b381c] text-[#93bfa3] flex items-center justify-center flex-shrink-0">
+                <i class="ph-bold ph-fan text-2xl"></i>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Θρυμματιστής Κλαδιών</h4>
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Industrial Wood Chipper</h4>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-el">Αλέθει κλαδιά επιτόπου σε λίγα λεπτά, μετατρέποντάς τα σε φυσική εδαφοκάλυψη.</p>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-en hidden">Chips pruned branches on-site into uniform organic mulch in minutes.</p>
+              </div>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#1b381c] text-[#93bfa3] flex items-center justify-center flex-shrink-0">
+                <i class="ph-bold ph-gear-six text-2xl"></i>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Φρέζες Εδάφους</h4>
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Rotary Soil Tillers</h4>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-el">Αφράτεμα, όργωμα και προετοιμασία γης για κήπους, μποστάνια και νέες φυτεύσεις.</p>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-en hidden">Deep tilling and aeration for vegetable beds, gardens, and soil renewal.</p>
+              </div>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#1b381c] text-[#93bfa3] flex items-center justify-center flex-shrink-0">
+                <i class="ph-bold ph-scissors text-2xl"></i>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Χορτοκοπτικά & Θαμνοκοπτικά</h4>
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Heavy-Duty Brush Cutters</h4>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-el">Γρήγορος, καθαρός καθαρισμός μεγάλων οικοπέδων, πρανών και δύσβατων σημείων.</p>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-en hidden">Fast, thorough clearing of large plots, slopes, and overgrown boundaries.</p>
+              </div>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#1b381c] text-[#93bfa3] flex items-center justify-center flex-shrink-0">
+                <i class="ph-bold ph-tree-evergreen text-2xl"></i>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Εργαλεία Κλαδέματος Ακριβείας</h4>
+                <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Precision Pruning Gear</h4>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-el">Αλυσοπρίονα, τηλεσκοπικά και κλαδευτικά για καθαρές τομές που δεν τραυματίζουν το δέντρο.</p>
+                <p class="text-xs text-[#402b1c]/80 leading-relaxed lang-en hidden">Chainsaws and telescopic pruners for clean, disease-free cuts at every height.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 3-Step Simple Process Strip -->
+      <div class="bg-white/80 backdrop-blur-md border border-[#402b1c]/10 rounded-3xl p-7 sm:p-9 shadow-sm">
+        <div class="text-center mb-8">
+          <span class="text-[11px] uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Απλά & Ξεκάθαρα</span>
+          <span class="text-[11px] uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Simple & Transparent</span>
+          <h3 class="font-display font-extrabold text-2xl text-[#0f2410] mt-1">
+            <span class="lang-el">Πώς Δουλεύουμε σε 3 Βήματα</span>
+            <span class="lang-en hidden">How It Works in 3 Easy Steps</span>
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="flex items-start gap-4">
+            <span class="w-10 h-10 rounded-xl bg-[#1b381c] text-[#f9f7f4] font-display font-black text-base flex items-center justify-center flex-shrink-0">1</span>
+            <div>
+              <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Κάλεσε ή στείλε 2 φωτογραφίες</h4>
+              <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Call or Send 2 Photos</h4>
+              <p class="text-xs text-[#402b1c]/80 mt-1 leading-relaxed lang-el">Επικοινώνησε τηλεφωνικά ή στο WhatsApp/Viber και δείξε μας τον κήπο ή το οικόπεδό σου.</p>
+              <p class="text-xs text-[#402b1c]/80 mt-1 leading-relaxed lang-en hidden">Call or send quick photos via WhatsApp/Viber showing your garden or plot.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <span class="w-10 h-10 rounded-xl bg-[#1b381c] text-[#f9f7f4] font-display font-black text-base flex items-center justify-center flex-shrink-0">2</span>
+            <div>
+              <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Δωρεάν επίσκεψη & προσφορά</h4>
+              <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Free Site Visit & Quote</h4>
+              <p class="text-xs text-[#402b1c]/80 mt-1 leading-relaxed lang-el">Βλέπουμε τον χώρο από κοντά στην Ερμιονίδα και συμφωνούμε καθαρή τιμή χωρίς κρυφά κόστη.</p>
+              <p class="text-xs text-[#402b1c]/80 mt-1 leading-relaxed lang-en hidden">We inspect your property in Ermionida and give a clear, upfront estimate.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <span class="w-10 h-10 rounded-xl bg-[#1b381c] text-[#f9f7f4] font-display font-black text-base flex items-center justify-center flex-shrink-0">3</span>
+            <div>
+              <h4 class="font-display font-bold text-base text-[#0f2410] lang-el">Καθαρή βιολογική εκτέλεση</h4>
+              <h4 class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Spotless Organic Execution</h4>
+              <p class="text-xs text-[#402b1c]/80 mt-1 leading-relaxed lang-el">Ολοκληρώνουμε τη δουλειά με σεβασμό στη φύση, θρυμματίζοντας τα κλαδιά χωρίς σκουπίδια.</p>
+              <p class="text-xs text-[#402b1c]/80 mt-1 leading-relaxed lang-en hidden">We finish on schedule with zero chemicals, zero burning, and zero waste left behind.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SEASONAL CARE CALENDAR FOR ERMIONIDA -->
+  <section id="seasons" class="scroll-mt-20 py-24 px-6 md:px-12 bg-[#f7f4ee] organic-grain border-b border-[#402b1c]/8">
+    <div class="max-w-7xl mx-auto flex flex-col gap-12 reveal">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-5">
+        <div class="flex flex-col gap-3 max-w-2xl">
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Ημερολόγιο Εργασιών Ερμιονίδας</span>
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Ermionida Seasonal Care Guide</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0f2410] leading-tight">
+            <span class="lang-el">Τι χρειάζεται το κτήμα σας <span class="text-[#274f29]">κάθε εποχή</span></span>
+            <span class="lang-en hidden">What your land needs <span class="text-[#274f29]">every season</span></span>
+          </h2>
+        </div>
+        <p class="text-sm text-[#402b1c]/80 max-w-sm md:text-right">
+          <span class="lang-el">Κάθε εποχή στην Αργολίδα έχει τις δικές της ανάγκες. Φροντίζουμε τον χώρο σας τη σωστή στιγμή.</span>
+          <span class="lang-en hidden">Every season in Argolida brings different needs. We care for your property at the exact right time.</span>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- Spring -->
+        <div data-season="spring" class="season-card glass-card p-6 rounded-3xl flex flex-col justify-between gap-5 relative">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-[#173318]/8 text-[#173318] flex items-center justify-center">
+                <i class="ph-bold ph-flower-tulip text-2xl"></i>
+              </div>
+              <span class="season-now-badge hidden text-[10px] font-black uppercase tracking-wider bg-[#c9a55c] text-[#0c1d0d] px-2.5 py-1 rounded-full">
+                <span class="lang-el">Τώρα</span><span class="lang-en hidden">Now</span>
+              </span>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-el">Μάρτιος – Μάιος</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-en hidden">March – May</span>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-el">Άνοιξη</h3>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-en hidden">Spring</h3>
+            </div>
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/85">
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Αντιπυρικός καθαρισμός οικοπέδων</span><span class="lang-en hidden">Fire-safety plot clearing</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Φρεζάρισμα για μποστάνι & κήπο</span><span class="lang-en hidden">Rotary tilling for garden beds</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Ετοιμασία εξοχικών πριν το καλοκαίρι</span><span class="lang-en hidden">Pre-summer villa garden prep</span></li>
+            </ul>
+          </div>
+          <button onclick="scrollToContact(1)" class="text-xs font-extrabold uppercase tracking-wider text-[#173318] hover:text-[#b38e44] transition-colors flex items-center gap-1.5 cursor-pointer w-fit">
+            <span class="lang-el">Κλείστε ραντεβού</span><span class="lang-en hidden">Book now</span>
+            <i class="ph-bold ph-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- Summer -->
+        <div data-season="summer" class="season-card glass-card p-6 rounded-3xl flex flex-col justify-between gap-5 relative">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-[#173318]/8 text-[#173318] flex items-center justify-center">
+                <i class="ph-bold ph-sun text-2xl"></i>
+              </div>
+              <span class="season-now-badge hidden text-[10px] font-black uppercase tracking-wider bg-[#c9a55c] text-[#0c1d0d] px-2.5 py-1 rounded-full">
+                <span class="lang-el">Τώρα</span><span class="lang-en hidden">Now</span>
+              </span>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-el">Ιούνιος – Αύγουστος</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-en hidden">June – August</span>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-el">Καλοκαίρι</h3>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-en hidden">Summer</h3>
+            </div>
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/85">
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Εδαφοκάλυψη για 60% λιγότερο νερό</span><span class="lang-en hidden">Mulching for 60% less irrigation</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Τακτική συντήρηση κήπων & βιλών</span><span class="lang-en hidden">Regular garden & villa upkeep</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Έλεγχος ποτίσματος & βοτάνισμα</span><span class="lang-en hidden">Drip irrigation check & weeding</span></li>
+            </ul>
+          </div>
+          <button onclick="scrollToContact(6)" class="text-xs font-extrabold uppercase tracking-wider text-[#173318] hover:text-[#b38e44] transition-colors flex items-center gap-1.5 cursor-pointer w-fit">
+            <span class="lang-el">Κλείστε ραντεβού</span><span class="lang-en hidden">Book now</span>
+            <i class="ph-bold ph-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- Autumn -->
+        <div data-season="autumn" class="season-card glass-card p-6 rounded-3xl flex flex-col justify-between gap-5 relative">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-[#173318]/8 text-[#173318] flex items-center justify-center">
+                <i class="ph-bold ph-leaf text-2xl"></i>
+              </div>
+              <span class="season-now-badge hidden text-[10px] font-black uppercase tracking-wider bg-[#c9a55c] text-[#0c1d0d] px-2.5 py-1 rounded-full">
+                <span class="lang-el">Τώρα</span><span class="lang-en hidden">Now</span>
+              </span>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-el">Σεπτέμβριος – Νοέμβριος</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-en hidden">September – November</span>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-el">Φθινόπωρο</h3>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-en hidden">Autumn</h3>
+            </div>
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/85">
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Φρεζάρισμα & ενσωμάτωση κομπόστ</span><span class="lang-en hidden">Tilling & organic compost feeding</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Φύτευση ενδημικών δέντρων & θάμνων</span><span class="lang-en hidden">Planting native trees & shrubs</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Καθαρισμός ελαιώνων πριν τη συγκομιδή</span><span class="lang-en hidden">Pre-harvest olive grove clearing</span></li>
+            </ul>
+          </div>
+          <button onclick="scrollToContact(2)" class="text-xs font-extrabold uppercase tracking-wider text-[#173318] hover:text-[#b38e44] transition-colors flex items-center gap-1.5 cursor-pointer w-fit">
+            <span class="lang-el">Κλείστε ραντεβού</span><span class="lang-en hidden">Book now</span>
+            <i class="ph-bold ph-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- Winter -->
+        <div data-season="winter" class="season-card glass-card p-6 rounded-3xl flex flex-col justify-between gap-5 relative">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <div class="w-12 h-12 rounded-2xl bg-[#173318]/8 text-[#173318] flex items-center justify-center">
+                <i class="ph-bold ph-scissors text-2xl"></i>
+              </div>
+              <span class="season-now-badge hidden text-[10px] font-black uppercase tracking-wider bg-[#c9a55c] text-[#0c1d0d] px-2.5 py-1 rounded-full">
+                <span class="lang-el">Τώρα</span><span class="lang-en hidden">Now</span>
+              </span>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-el">Δεκέμβριος – Φεβρουάριος</span>
+              <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#7c5c43] lang-en hidden">December – February</span>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-el">Χειμώνας</h3>
+              <h3 class="font-display font-bold text-xl text-[#0c1d0d] mt-0.5 lang-en hidden">Winter</h3>
+            </div>
+            <ul class="flex flex-col gap-2 text-xs text-[#402b1c]/85">
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Κλάδεμα ελαιώνων & οπωροφόρων</span><span class="lang-en hidden">Olive grove & fruit tree pruning</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Επιτόπιος θρυμματισμός κλαδιών</span><span class="lang-en hidden">On-site branch wood chipping</span></li>
+              <li class="flex items-start gap-2"><i class="ph-bold ph-check text-[#274f29] mt-0.5"></i><span class="lang-el">Υγειονομικό κλάδεμα προστασίας</span><span class="lang-en hidden">Sanitary & wind-safety pruning</span></li>
+            </ul>
+          </div>
+          <button onclick="scrollToContact(4)" class="text-xs font-extrabold uppercase tracking-wider text-[#173318] hover:text-[#b38e44] transition-colors flex items-center gap-1.5 cursor-pointer w-fit">
+            <span class="lang-el">Κλείστε ραντεβού</span><span class="lang-en hidden">Book now</span>
+            <i class="ph-bold ph-arrow-right"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE ECO-CYCLE SECTION -->
+  <section id="eco-cycle" class="scroll-mt-20 py-24 px-6 md:px-12 bg-[#f9f7f4] relative overflow-hidden">
+
+    <div class="max-w-6xl mx-auto flex flex-col gap-16 relative z-10 reveal">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto flex flex-col gap-3">
+        <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Η Κυκλική μας Φιλοσοφία</span>
+        <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Our Circular Philosophy</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0f2410]">
+          <span class="lang-el">Ο Κύκλος της Φύσης <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#2c592e] to-[#7c5c43]">Μηδενικών Αποβλήτων</span></span>
+          <span class="lang-en hidden">The Zero-Waste <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#2c592e] to-[#7c5c43]">Eco-Cycle</span></span>
+        </h2>
+        <p class="text-sm sm:text-base text-[#402b1c]/85">
+          <span class="lang-el">Στη φύση τίποτα δεν πάει χαμένο. Αντί να καίμε ή να πετάμε τα κλαδιά, τα επιστρέφουμε στο έδαφος ως φυσική τροφή και προστασία.</span>
+          <span class="lang-en hidden">In nature, nothing is wasted. Instead of burning or dumping pruned branches, we return them directly to the soil as natural nourishment and protection.</span>
+        </p>
+      </div>
+
+      <!-- Interactive Cycle Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- Interactive Graphic (7 Cols) -->
+        <div class="lg:col-span-7 flex flex-col items-center justify-center relative">
+
+          <div class="absolute w-[290px] h-[290px] sm:w-[370px] sm:h-[370px] pointer-events-none z-0">
+            <svg viewBox="0 0 200 200" class="w-full h-full text-[#93bfa3]/40">
+              <circle cx="100" cy="100" r="70" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 5" />
+              <circle cx="100" cy="100" r="70" fill="none" stroke="var(--forest-accent)" stroke-width="2" stroke-dasharray="40 100" stroke-linecap="round" class="spinning-circle opacity-80" />
+            </svg>
+          </div>
+
+          <div class="relative w-[320px] h-[320px] sm:w-[400px] sm:h-[400px] z-10">
+
+            <div class="absolute inset-0 m-auto w-24 h-24 sm:w-28 sm:h-28 rounded-full bg-[#1b381c] shadow-2xl flex flex-col items-center justify-center text-[#f9f7f4] z-20">
+              <i class="ph-fill ph-recycle text-3xl text-[#93bfa3] animate-spin" style="animation-duration: 25s"></i>
+              <span class="text-[9px] uppercase tracking-widest font-black text-[#c5a059] mt-1.5">OrgaCare</span>
+            </div>
+
+            <!-- Node 1: PRUNING -->
+            <button id="node-1" data-step="1"
+              class="cycle-node active absolute top-0 left-1/2 -translate-x-1/2 w-[108px] h-[108px] sm:w-[124px] sm:h-[124px] rounded-full bg-white border border-[#402b1c]/10 flex flex-col items-center justify-center px-2 shadow-lg hover:border-[#93bfa3] hover:shadow-xl focus:outline-none text-center"
+              aria-label="Βήμα 1: Κλάδεμα">
+              <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1b381c]/5 flex items-center justify-center text-[#1b381c] mb-1">
+                <i class="ph-bold ph-scissors text-base sm:text-lg"></i>
+              </span>
+              <span class="text-[9px] font-black text-[#7c5c43] leading-none">01</span>
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#0f2410] leading-tight mt-0.5 lang-el">Κλάδεμα</span>
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#0f2410] leading-tight mt-0.5 lang-en hidden">Prune</span>
+            </button>
+
+            <!-- Node 2: CHIPPING -->
+            <button id="node-2" data-step="2"
+              class="cycle-node absolute bottom-2 right-0 sm:right-1 w-[108px] h-[108px] sm:w-[124px] sm:h-[124px] rounded-full bg-white border border-[#402b1c]/10 flex flex-col items-center justify-center px-2 shadow-lg hover:border-[#93bfa3] hover:shadow-xl focus:outline-none text-center"
+              aria-label="Βήμα 2: Θρυμματισμός">
+              <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1b381c]/5 flex items-center justify-center text-[#1b381c] mb-1">
+                <i class="ph-bold ph-fan text-base sm:text-lg"></i>
+              </span>
+              <span class="text-[9px] font-black text-[#7c5c43] leading-none">02</span>
+              <span class="text-[10px] sm:text-[11px] font-extrabold text-[#0f2410] leading-tight mt-0.5 lang-el">Θρυμματισμός</span>
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#0f2410] leading-tight mt-0.5 lang-en hidden">Chip</span>
+            </button>
+
+            <!-- Node 3: NOURISH -->
+            <button id="node-3" data-step="3"
+              class="cycle-node absolute bottom-2 left-0 sm:left-1 w-[108px] h-[108px] sm:w-[124px] sm:h-[124px] rounded-full bg-white border border-[#402b1c]/10 flex flex-col items-center justify-center px-2 shadow-lg hover:border-[#93bfa3] hover:shadow-xl focus:outline-none text-center"
+              aria-label="Βήμα 3: Θρέψη">
+              <span class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1b381c]/5 flex items-center justify-center text-[#1b381c] mb-1">
+                <i class="ph-bold ph-globe-hemisphere-west text-base sm:text-lg"></i>
+              </span>
+              <span class="text-[9px] font-black text-[#7c5c43] leading-none">03</span>
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#0f2410] leading-tight mt-0.5 lang-el">Θρέψη</span>
+              <span class="text-[11px] sm:text-xs font-extrabold text-[#0f2410] leading-tight mt-0.5 lang-en hidden">Nourish</span>
+            </button>
+
+          </div>
+
+          <div class="mt-8 text-xs text-[#7c5c43] font-bold flex items-center gap-1.5 bg-[#f9f7f4] px-4 py-1.5 rounded-full border border-[#402b1c]/5 shadow-sm">
+            <i class="ph-bold ph-hand-pointing text-[#1b381c]"></i>
+            <span class="lang-el">Πατήστε σε ένα στάδιο για να δείτε τη διαδικασία</span>
+            <span class="lang-en hidden">Click a stage to explore the process</span>
+          </div>
+
+        </div>
+
+        <!-- Information Details Panel (5 Cols) -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+
+          <div class="glass-card p-8 rounded-3xl border border-[#93bfa3]/30 shadow-xl relative overflow-hidden">
+            <div class="absolute -top-6 -right-6 w-20 h-20 text-[#93bfa3]/10 pointer-events-none">
+              <i class="ph ph-leaf text-8xl"></i>
+            </div>
+
+            <div class="w-10 h-10 rounded-xl bg-[#1b381c] text-[#f9f7f4] font-display font-black text-lg flex items-center justify-center shadow-md mb-6" id="cycle-step-num">
+              01
+            </div>
+
+            <div class="flex flex-col gap-1 mb-4">
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-bold" id="cycle-greek-title">ΚΛΑΔΕΜΑ & ΚΑΘΑΡΙΣΜΟΣ</span>
+              <h3 class="font-display font-bold text-2xl text-[#0f2410]" id="cycle-english-title">Επιλεκτικό Κλάδεμα με Σεβασμό στο Δέντρο</h3>
+            </div>
+
+            <p class="text-sm text-[#402b1c]/90 leading-relaxed min-h-[100px] fade-transition" id="cycle-description"></p>
+
+            <hr class="border-[#402b1c]/10 my-5">
+
+            <ul class="flex flex-col gap-3 text-xs text-[#402b1c]/85 fade-transition" id="cycle-bullet-list"></ul>
+          </div>
+
+          <!-- Educational Callout -->
+          <div class="flex gap-4 items-start p-5 rounded-2xl bg-[#1b381c] text-[#f9f7f4] shadow-md">
+            <span class="w-10 h-10 rounded-xl bg-[#93bfa3]/20 flex items-center justify-center text-[#93bfa3] flex-shrink-0">
+              <i class="ph-bold ph-fire-extinguisher text-xl"></i>
+            </span>
+            <div class="flex flex-col gap-1">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-[#c5a059] lang-el">Πείτε ΟΧΙ στην Καύση Κλαδιών</h4>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-[#c5a059] lang-en hidden">Say NO to Open Burning</h4>
+              <p class="text-[11px] text-[#f9f7f4]/80 leading-normal lang-el">
+                Το κάψιμο των κλαδιών εγκυμονεί κίνδυνο πυρκαγιάς και καταστρέφει τον πολύτιμο οργανικό άνθρακα. Με τον θρυμματισμό, τον επιστρέφουμε στο έδαφος εκεί που ανήκει.
+              </p>
+              <p class="text-[11px] text-[#f9f7f4]/80 leading-normal lang-en hidden">
+                Open burning creates fire hazards and destroys valuable organic carbon. By chipping branches on-site, we lock carbon back into your soil where it belongs.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT / ECO-FOOTPRINT CALCULATOR -->
+  <section id="calculator" class="scroll-mt-20 py-24 px-6 md:px-12 text-[#f9f7f4] relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 w-full h-full">
+      <img src="assets/olive_grove_bg.png" alt="Ελαιώνας Αργολίδας" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-25 bg-nature-parallax">
+      <div class="absolute inset-0 bg-gradient-to-br from-[#0f2410]/95 via-[#1b381c]/90 to-[#0f2410]/95"></div>
+    </div>
+
+    <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+
+      <!-- Calculator Inputs (7 Cols) -->
+      <div class="lg:col-span-7 flex flex-col gap-8">
+        <div class="flex flex-col gap-4">
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#c5a059] lang-el">Μετρήσιμο Κέρδος για το Κτήμα σας</span>
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#c5a059] lang-en hidden">Measurable Value for Your Land</span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl leading-tight">
+            <span class="lang-el">Υπολογίστε το <span class="underline decoration-[#93bfa3] decoration-2 underline-offset-4">Οικολογικό Όφελος</span> του Χώρου σας</span>
+            <span class="lang-en hidden">Estimate Your Property's <span class="underline decoration-[#93bfa3] decoration-2 underline-offset-4">Green Impact</span></span>
+          </h2>
+          <p class="text-sm text-[#f9f7f4]/80 leading-relaxed max-w-xl">
+            <span class="lang-el">Ρυθμίστε τα τετραγωνικά και τον αριθμό των δέντρων σας για να δείτε πόσο νερό, φυσικό λίπασμα (mulch) και CO₂ κερδίζετε κάθε χρόνο με τη μέθοδο του θρυμματισμού.</span>
+            <span class="lang-en hidden">Adjust your land size and tree count to see how much irrigation water, natural mulch, and CO₂ you save every year with our zero-waste chipping cycle.</span>
+          </p>
+        </div>
+
+        <div class="dark-glass-card p-7 sm:p-8 rounded-3xl flex flex-col gap-8">
+          <!-- Slider 1: Size -->
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-semibold text-white/90 lang-el">Μέγεθος Κήπου / Οικοπέδου (τ.μ.)</span>
+              <span class="font-semibold text-white/90 lang-en hidden">Garden / Plot Size (sq. meters)</span>
+              <span class="font-display font-bold text-base text-[#c5a059]" id="calc-val-size">1.000 τ.μ.</span>
+            </div>
+            <input type="range" id="slider-size" min="100" max="10000" step="100" value="1000" class="cursor-pointer">
+            <div class="flex justify-between text-[10px] text-white/55 font-medium">
+              <span class="lang-el">100 τ.μ. (Κήπος)</span>
+              <span class="lang-en hidden">100 m² (Garden)</span>
+              <span class="lang-el">10.000 τ.μ. (Μεγάλο Οικόπεδο)</span>
+              <span class="lang-en hidden">10,000 m² (Large Estate)</span>
+            </div>
+          </div>
+
+          <!-- Slider 2: Trees -->
+          <div class="flex flex-col gap-3">
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-semibold text-white/90 lang-el">Αριθμός Δέντρων (Ελιές / Οπωροφόρα)</span>
+              <span class="font-semibold text-white/90 lang-en hidden">Number of Trees (Olive / Fruit / Tall)</span>
+              <span class="font-display font-bold text-base text-[#c5a059]" id="calc-val-trees">25 Δέντρα</span>
+            </div>
+            <input type="range" id="slider-trees" min="1" max="250" step="1" value="25" class="cursor-pointer">
+            <div class="flex justify-between text-[10px] text-white/55 font-medium">
+              <span class="lang-el">1 Δέντρο</span>
+              <span class="lang-en hidden">1 Tree</span>
+              <span class="lang-el">250 Δέντρα</span>
+              <span class="lang-en hidden">250 Trees</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Calculator Outputs (5 Cols) -->
+      <div class="lg:col-span-5 flex flex-col gap-6">
+        <div class="bg-[#f0eae1] text-[#0f2410] p-8 sm:p-10 rounded-[2.5rem] shadow-2xl flex flex-col gap-7 border border-[#c5a059]/25 relative">
+          <div class="absolute -bottom-6 -right-6 w-24 h-24 text-[#1b381c]/5 pointer-events-none">
+            <i class="ph ph-globe text-8xl"></i>
+          </div>
+
+          <h3 class="font-display font-bold text-xl border-b border-[#0f2410]/15 pb-4 text-[#0f2410]">
+            <span class="lang-el">Εκτιμώμενο Ετήσιο Όφελος</span>
+            <span class="lang-en hidden">Estimated Annual Benefit</span>
+          </h3>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-[#1b381c]/10 flex items-center justify-center flex-shrink-0">
+              <i class="ph-bold ph-drop text-2xl text-[#2c592e]"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-extrabold lang-el">Εξοικονόμηση Νερού</span>
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-extrabold lang-en hidden">Water Saved</span>
+              <span class="font-display font-black text-2xl text-[#1b381c] mt-0.5" id="out-water">37.500 Λίτρα</span>
+              <span class="text-[11px] text-[#402b1c]/80 font-medium lang-el">Η φυσική εδαφοκάλυψη συγκρατεί έως 60% της υγρασίας το καλοκαίρι.</span>
+              <span class="text-[11px] text-[#402b1c]/80 font-medium lang-en hidden">Natural woodchip mulch retains up to 60% soil moisture in summer heat.</span>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-[#1b381c]/10 flex items-center justify-center flex-shrink-0">
+              <i class="ph-bold ph-nut text-2xl text-[#2c592e]"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-extrabold lang-el">Φυσικό Θρύμμα / Κομπόστ</span>
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-extrabold lang-en hidden">Organic Mulch Produced</span>
+              <span class="font-display font-black text-2xl text-[#1b381c] mt-0.5" id="out-mulch">550 κιλά</span>
+              <span class="text-[11px] text-[#402b1c]/80 font-medium lang-el">Πλούσια οργανική τροφή από τα ίδια σας τα κλαδιά, χωρίς χημικά.</span>
+              <span class="text-[11px] text-[#402b1c]/80 font-medium lang-en hidden">Rich organic groundcover made from your own branches, zero chemicals.</span>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-[#1b381c]/10 flex items-center justify-center flex-shrink-0">
+              <i class="ph-bold ph-cloud-arrow-down text-2xl text-[#2c592e]"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-extrabold lang-el">Δέσμευση Άνθρακα στο Χώμα</span>
+              <span class="text-xs uppercase tracking-widest text-[#7c5c43] font-extrabold lang-en hidden">Carbon Retained in Soil</span>
+              <span class="font-display font-black text-2xl text-[#1b381c] mt-0.5" id="out-co2">869 κιλά CO₂</span>
+              <span class="text-[11px] text-[#402b1c]/80 font-medium lang-el">Αποτροπή καπνού από καύση και ενίσχυση της γονιμότητας του εδάφους.</span>
+              <span class="text-[11px] text-[#402b1c]/80 font-medium lang-en hidden">Prevented from open-burning smoke and safely stored in soil biology.</span>
+            </div>
+          </div>
+
+          <div class="text-[10px] text-[#7c5c43] text-center italic border-t border-[#0f2410]/10 pt-4 lang-el">
+            *Εκτίμηση βασισμένη σε γεωπονικά δεδομένα για το ξηροθερμικό κλίμα της Ερμιονίδας & Αργολίδας.
+          </div>
+          <div class="text-[10px] text-[#7c5c43] text-center italic border-t border-[#0f2410]/10 pt-4 lang-en hidden">
+            *Estimates based on agronomy models for the Mediterranean climate of Ermionida, Argolida.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT GEORGE SECTION -->
+  <section id="about" class="scroll-mt-20 py-24 px-6 md:px-12 xl:px-20 bg-[#f9f7f4] relative overflow-hidden border-b border-[#402b1c]/8">
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-14 items-center relative z-10 reveal">
+
+      <!-- Copy Text Block (6 Cols) -->
+      <div class="lg:col-span-6 flex flex-col gap-6">
+        <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Γνωρίστε τον Γιώργο</span>
+        <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Meet George</span>
+
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0f2410] leading-tight">
+          <span class="lang-el">Αγάπη για τη Γη, <span class="text-[#2c592e]">Βιολογική Γνώση & Μεράκι</span></span>
+          <span class="lang-en hidden">Love for the Land, <span class="text-[#2c592e]">Organic Knowledge & Craft</span></span>
+        </h2>
+
+        <p class="text-sm sm:text-base text-[#402b1c]/90 leading-relaxed">
+          <span class="lang-el">
+            Ο Γιώργος είναι ένας νέος άνθρωπος με βαθιά αγάπη για τη φύση και τη γη της Ερμιονίδας. Μεγάλωσε μαθαίνοντας από κοντά πώς λειτουργεί το χώμα και τα δέντρα — και επέλεξε συνειδητά να δουλεύει <strong>αποκλειστικά με τη βιολογική σχολή</strong>.
+          </span>
+          <span class="lang-en hidden">
+            George is a passionate young specialist with a deep love for nature and the land of Ermionida. Having grown up close to traditional Greek farming, he made a conscious choice to work <strong>strictly within the organic school</strong>.
+          </span>
+        </p>
+
+        <blockquote class="text-sm sm:text-base text-[#402b1c]/95 font-semibold bg-[#93bfa3]/15 border-l-4 border-[#2c592e] p-5 rounded-r-2xl">
+          <span class="lang-el">«Η γη σου επιστρέφει ακριβώς ό,τι της δίνεις. Αντί να ψεκάζουμε με φάρμακα και να καίμε τα κλαδιά, δίνουμε πίσω στο χώμα ό,τι παράγει η ίδια η φύση.» — Γιώργος</span>
+          <span class="lang-en hidden">"The earth gives back exactly what you give it. Instead of spraying chemicals and burning branches, we return to the soil what nature itself provides." — George</span>
+        </blockquote>
+
+        <p class="text-sm text-[#402b1c]/85 leading-relaxed">
+          <span class="lang-el">
+            Επενδύοντας σε σύγχρονο εξοπλισμό (θρυμματιστή κλαδιών, φρέζες, χορτοκοπτικά και εργαλεία ακριβείας), προσφέρει σε ιδιοκτήτες σπιτιών, βιλών και οικοπέδων μια δουλειά καθαρή, υπεύθυνη και φιλική προς το περιβάλλον.
+          </span>
+          <span class="lang-en hidden">
+            Investing in modern equipment — wood chipper, rotary tillers, brush cutters, and precision tools — he delivers clean, reliable, and eco-friendly care for homes, holiday villas, and plots across Ermionida.
+          </span>
+        </p>
+
+        <div class="grid grid-cols-2 gap-4 mt-2">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-lg bg-[#1b381c]/10 flex items-center justify-center text-[#1b381c]">
+              <i class="ph-bold ph-heart"></i>
+            </span>
+            <span class="text-xs font-bold text-[#0f2410] lang-el">Προσωπική Φροντίδα & Μεράκι</span>
+            <span class="text-xs font-bold text-[#0f2410] lang-en hidden">Personal Care & Pride</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-lg bg-[#1b381c]/10 flex items-center justify-center text-[#1b381c]">
+              <i class="ph-bold ph-leaf"></i>
+            </span>
+            <span class="text-xs font-bold text-[#0f2410] lang-el">100% Βιολογικές Μέθοδοι</span>
+            <span class="text-xs font-bold text-[#0f2410] lang-en hidden">100% Organic Methods</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-lg bg-[#1b381c]/10 flex items-center justify-center text-[#1b381c]">
+              <i class="ph-bold ph-gear"></i>
+            </span>
+            <span class="text-xs font-bold text-[#0f2410] lang-el">Δικός μας Εξοπλισμός</span>
+            <span class="text-xs font-bold text-[#0f2410] lang-en hidden">Own Modern Machinery</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-lg bg-[#1b381c]/10 flex items-center justify-center text-[#1b381c]">
+              <i class="ph-bold ph-map-pin"></i>
+            </span>
+            <span class="text-xs font-bold text-[#0f2410] lang-el">Τοπικός στην Ερμιονίδα</span>
+            <span class="text-xs font-bold text-[#0f2410] lang-en hidden">Local to Ermionida</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portrait Card (6 Cols) -->
+      <div class="lg:col-span-6 grid grid-cols-1 gap-6 relative max-w-md w-full mx-auto">
+        <div class="absolute -top-10 -left-10 w-32 h-32 text-[#7c5c43]/10 pointer-events-none z-0">
+          <i class="ph ph-tree-evergreen text-9xl"></i>
+        </div>
+
+        <div class="glass-card p-6 rounded-3xl flex flex-col gap-5 z-10 border border-[#93bfa3]/25 shadow-xl relative group">
+          <!-- Tip: Replace assets/founder_george.png with George's real portrait photo whenever ready -->
+          <div class="w-full aspect-square rounded-2xl relative overflow-hidden shadow-md">
+            <img src="assets/founder_george.png" alt="Γιώργος — Ιδρυτής OrgaCare" loading="lazy" decoding="async"
+              class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0f2410]/85 via-[#0f2410]/20 to-transparent z-10"></div>
+
+            <div class="absolute bottom-4 left-4 text-white z-20 flex flex-col">
+              <span class="text-[10px] uppercase tracking-widest font-black text-[#93bfa3] lang-el">Ιδρυτής • OrgaCare</span>
+              <span class="text-[10px] uppercase tracking-widest font-black text-[#93bfa3] lang-en hidden">Founder • OrgaCare</span>
+              <span class="font-display font-bold text-xl lang-el">Γιώργος</span>
+              <span class="font-display font-bold text-xl lang-en hidden">George</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <span class="text-[10px] font-black uppercase tracking-wider text-[#7c5c43] lang-el">Βιολογική Φροντίδα Κήπων & Οικοπέδων</span>
+            <span class="text-[10px] font-black uppercase tracking-wider text-[#7c5c43] lang-en hidden">Organic Garden, Plot & Tree Care</span>
+            <p class="text-xs text-[#402b1c]/85 leading-relaxed lang-el">
+              Για τον Γιώργο, τα δέντρα και το χώμα είναι ένας ζωντανός οργανισμός. Με συνέπεια, καθαρή δουλειά και σεβασμό στον χώρο του κάθε πελάτη, φροντίζει κάθε κήπο και οικόπεδο σαν να ήταν δικό του.
+            </p>
+            <p class="text-xs text-[#402b1c]/85 leading-relaxed lang-en hidden">
+              For George, trees and soil form one living organism. With reliability, spotless work, and genuine respect for every client's property, he cares for each garden and plot as if it were his own.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEW SECTION: FAQ ACCORDION -->
+  <section id="faq" class="scroll-mt-20 py-24 px-6 md:px-12 bg-[#ece4d8]/80 organic-grain border-b border-[#402b1c]/10">
+    <div class="max-w-4xl mx-auto flex flex-col gap-12 reveal">
+      <div class="text-center flex flex-col gap-3">
+        <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Όσα Θέλετε να Ξέρετε</span>
+        <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Good to Know</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0f2410]">
+          <span class="lang-el">Συχνές Ερωτήσεις</span>
+          <span class="lang-en hidden">Frequently Asked Questions</span>
+        </h2>
+      </div>
+
+      <div class="flex flex-col gap-4">
+
+        <!-- FAQ 1 -->
+        <div class="faq-item open glass-card rounded-2xl border border-[#402b1c]/10 overflow-hidden">
+          <button class="faq-trigger w-full p-6 text-left flex items-center justify-between gap-4 cursor-pointer" aria-expanded="true">
+            <span class="font-display font-bold text-base text-[#0f2410] lang-el">Αναλαμβάνετε και μικρούς κήπους σπιτιών ή μόνο μεγάλα οικόπεδα;</span>
+            <span class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Do you handle small home gardens as well as large plots?</span>
+            <i class="ph-bold ph-caret-down faq-chevron text-[#1b381c] text-lg transition-transform duration-300 flex-shrink-0"></i>
+          </button>
+          <div class="faq-content">
+            <div class="overflow-hidden">
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Αναλαμβάνουμε και τα δύο! Από έναν μικρό οικογενειακό κήπο, αυλή ή μποστάνι που χρειάζεται φρεζάρισμα και φροντίδα, μέχρι μεγάλα ακαθάριστα οικόπεδα, ελαιώνες και κήπους βιλών.
+              </p>
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Both! From a small residential garden, courtyard, or vegetable bed needing tilling and upkeep, all the way to large overgrown plots, olive groves, and holiday villa estates.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item glass-card rounded-2xl border border-[#402b1c]/10 overflow-hidden">
+          <button class="faq-trigger w-full p-6 text-left flex items-center justify-between gap-4 cursor-pointer" aria-expanded="false">
+            <span class="font-display font-bold text-base text-[#0f2410] lang-el">Τι γίνονται τα κλαδιά μετά το κλάδεμα ή τον καθαρισμό;</span>
+            <span class="font-display font-bold text-base text-[#0f2410] lang-en hidden">What happens to the branches after pruning or clearing?</span>
+            <i class="ph-bold ph-caret-down faq-chevron text-[#1b381c] text-lg transition-transform duration-300 flex-shrink-0"></i>
+          </button>
+          <div class="faq-content">
+            <div class="overflow-hidden">
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Με τον επαγγελματικό μας θρυμματιστή τα αλέθουμε επιτόπου στον χώρο σας. Μετατρέπονται σε καθαρό θρύμμα ξύλου (mulch) που απλώνεται γύρω από τα δέντρα — κρατά υγρασία, εμποδίζει τα αγριόχορτα και γίνεται φυσικό λίπασμα. Έτσι δεν χρειάζεται ούτε καύση ούτε έξοδα αποκομιδής!
+              </p>
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                We chip them directly on-site using our professional wood chipper. They turn into clean organic mulch spread around your trees — locking in moisture, blocking weeds, and enriching the soil. No burning and no costly haulage trucks needed!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item glass-card rounded-2xl border border-[#402b1c]/10 overflow-hidden">
+          <button class="faq-trigger w-full p-6 text-left flex items-center justify-between gap-4 cursor-pointer" aria-expanded="false">
+            <span class="font-display font-bold text-base text-[#0f2410] lang-el">Χρησιμοποιείτε καθόλου φυτοφάρμακα ή χημικά λιπάσματα;</span>
+            <span class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Do you use any chemical pesticides or synthetic fertilizers?</span>
+            <i class="ph-bold ph-caret-down faq-chevron text-[#1b381c] text-lg transition-transform duration-300 flex-shrink-0"></i>
+          </button>
+          <div class="faq-content">
+            <div class="overflow-hidden">
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Ποτέ. Ακολουθούμε αυστηρά τη βιολογική σχολή: μηχανικός καθαρισμός, σωστό κλάδεμα, φρεζάρισμα, κομπόστ και φυσική εδαφοκάλυψη. Ο χώρος σας παραμένει 100% ασφαλής για παιδιά, κατοικίδια και μέλισσες.
+              </p>
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Never. We strictly follow the organic school: mechanical clearing, proper pruning, rotary tilling, compost, and natural mulching. Your property stays 100% safe for children, pets, and pollinators.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item glass-card rounded-2xl border border-[#402b1c]/10 overflow-hidden">
+          <button class="faq-trigger w-full p-6 text-left flex items-center justify-between gap-4 cursor-pointer" aria-expanded="false">
+            <span class="font-display font-bold text-base text-[#0f2410] lang-el">Ποιες περιοχές εξυπηρετείτε;</span>
+            <span class="font-display font-bold text-base text-[#0f2410] lang-en hidden">Which areas do you cover?</span>
+            <i class="ph-bold ph-caret-down faq-chevron text-[#1b381c] text-lg transition-transform duration-300 flex-shrink-0"></i>
+          </button>
+          <div class="faq-content">
+            <div class="overflow-hidden">
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Εξυπηρετούμε όλη την <strong>Ερμιονίδα Αργολίδας</strong>: Κρανίδι, Ερμιόνη, Πόρτο Χέλι, Κοιλάδα, Κόστα, Θερμησία, Δίδυμα, Φούρνους, Ηλιόκαστρο και τις γύρω περιοχές.
+              </p>
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                We serve all of <strong>Ermionida, Argolida</strong>: Kranidi, Ermioni, Porto Heli, Koilada, Kosta, Thermisia, Didyma, Fournoi, Iliokastro, and surrounding areas.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item glass-card rounded-2xl border border-[#402b1c]/10 overflow-hidden">
+          <button class="faq-trigger w-full p-6 text-left flex items-center justify-between gap-4 cursor-pointer" aria-expanded="false">
+            <span class="font-display font-bold text-base text-[#0f2410] lang-el">Πώς μπορώ να πάρω γρήγορα μια εκτίμηση κόστους;</span>
+            <span class="font-display font-bold text-base text-[#0f2410] lang-en hidden">How can I get a quick estimate?</span>
+            <i class="ph-bold ph-caret-down faq-chevron text-[#1b381c] text-lg transition-transform duration-300 flex-shrink-0"></i>
+          </button>
+          <div class="faq-content">
+            <div class="overflow-hidden">
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-el">
+                Απλώς καλέστε τον Γιώργο στο <strong>694 772 8664</strong> ή στείλτε 2-3 φωτογραφίες του χώρου σας στο WhatsApp / Viber. Η επίσκεψη και η εκτίμηση είναι <strong>εντελώς δωρεάν</strong>, χωρίς καμία υποχρέωση.
+              </p>
+              <p class="px-6 pb-6 text-sm text-[#402b1c]/85 leading-relaxed lang-en hidden">
+                Simply call George at <strong>+30 694 772 8664</strong> or send 2–3 photos of your property via WhatsApp or Viber. Site visits and estimates are <strong>completely free</strong> with no obligation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="scroll-mt-20 py-24 px-6 md:px-12 bg-[#f9f7f4] relative">
+    <div class="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch reveal">
+
+      <!-- Contact Details Pane (5 Cols) -->
+      <div class="lg:col-span-5 flex flex-col justify-between gap-8">
+        <div class="flex flex-col gap-5">
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-el">Άμεση Επικοινωνία</span>
+          <span class="text-xs uppercase tracking-widest font-extrabold text-[#7c5c43] lang-en hidden">Get In Touch</span>
+
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#0f2410] leading-tight">
+            <span class="lang-el">Μιλήστε απευθείας <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-[#2c592e] to-[#7c5c43] underline decoration-[#93bfa3] underline-offset-4">με τον Γιώργο</span></span>
+            <span class="lang-en hidden">Reach out directly <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-[#2c592e] to-[#7c5c43] underline decoration-[#93bfa3] underline-offset-4">to George</span></span>
+          </h2>
+
+          <p class="text-sm text-[#402b1c]/85 leading-relaxed">
+            <span class="lang-el">Χρειάζεστε καθαρισμό οικοπέδου, φρεζάρισμα, κλάδεμα ή θρυμματισμό κλαδιών στην Ερμιονίδα; Καλέστε ή στείλτε μήνυμα για δωρεάν εκτίμηση!</span>
+            <span class="lang-en hidden">Need plot clearing, rotary tilling, pruning, or wood chipping in Ermionida? Call or message George directly for a free estimate!</span>
+          </p>
+        </div>
+
+        <!-- Direct Contact Cards -->
+        <div class="flex flex-col gap-3.5">
+
+          <!-- Phone -->
+          <a href="tel:+306947728664"
+            class="glass-card p-4 sm:p-5 rounded-2xl flex items-center gap-4 border border-[#402b1c]/5 shadow-sm group">
+            <div class="w-12 h-12 rounded-xl bg-[#1b381c] text-[#f9f7f4] flex items-center justify-center group-hover:bg-[#2c592e] transition-colors flex-shrink-0">
+              <i class="ph-bold ph-phone-call text-2xl"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-el">Τηλέφωνο</span>
+              <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-en hidden">Call George</span>
+              <span class="text-base font-black text-[#0f2410]">+30 694 772 8664</span>
+            </div>
+          </a>
+
+          <!-- WhatsApp -->
+          <a href="https://wa.me/306947728664" target="_blank" rel="noopener noreferrer"
+            class="wa-dynamic-link glass-card p-4 sm:p-5 rounded-2xl flex items-center justify-between border border-[#25d366]/25 bg-[#25d366]/5 hover:bg-[#25d366]/10 transition-colors shadow-sm group">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#25d366] text-white flex items-center justify-center flex-shrink-0 pulse-glow">
+                <i class="ph-fill ph-whatsapp-logo text-2xl"></i>
+              </div>
+              <div class="flex flex-col text-left">
+                <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-el">Άμεσο Μήνυμα & Φωτογραφίες</span>
+                <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-en hidden">Instant Chat & Photos</span>
+                <span class="text-base font-black text-[#0f2410]">WhatsApp</span>
+              </div>
+            </div>
+            <i class="ph-bold ph-arrow-right text-[#25d366] text-lg transition-transform group-hover:translate-x-1"></i>
+          </a>
+
+          <!-- Viber -->
+          <a href="viber://chat?number=%2B306947728664"
+            class="glass-card p-4 sm:p-5 rounded-2xl flex items-center justify-between border border-[#7360f2]/20 bg-[#7360f2]/5 hover:bg-[#7360f2]/10 transition-colors shadow-sm group">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#7360f2] text-white flex items-center justify-center flex-shrink-0">
+                <i class="ph-fill ph-chat-circle-dots text-2xl"></i>
+              </div>
+              <div class="flex flex-col text-left">
+                <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-el">Μήνυμα / Κλήση</span>
+                <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-en hidden">Message / Call</span>
+                <span class="text-base font-black text-[#0f2410]">Viber</span>
+              </div>
+            </div>
+            <i class="ph-bold ph-arrow-right text-[#7360f2] text-lg transition-transform group-hover:translate-x-1"></i>
+          </a>
+
+          <!-- Service Area -->
+          <div class="glass-card p-4 sm:p-5 rounded-2xl flex items-center gap-4 border border-[#402b1c]/5 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-[#1b381c]/10 text-[#1b381c] flex items-center justify-center flex-shrink-0">
+              <i class="ph-bold ph-map-pin text-2xl"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-el">Περιοχή Εξυπηρέτησης</span>
+              <span class="text-[10px] uppercase tracking-widest text-[#7c5c43] font-bold lang-en hidden">Service Area</span>
+              <span class="text-xs font-bold text-[#0f2410] lang-el">Ερμιονίδα Αργολίδας (Κρανίδι, Ερμιόνη, Πόρτο Χέλι, Κοιλάδα, Κόστα, Θερμησία, Δίδυμα)</span>
+              <span class="text-xs font-bold text-[#0f2410] lang-en hidden">Ermionida, Argolida (Kranidi, Ermioni, Porto Heli, Koilada, Kosta, Thermisia, Didyma)</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- WhatsApp-Powered Estimate Form Card (7 Cols) -->
+      <div class="lg:col-span-7">
+        <div class="bg-white p-7 sm:p-10 rounded-[2.5rem] shadow-xl border border-[#402b1c]/5 flex flex-col gap-6 h-full justify-between">
+
+          <div class="flex flex-col gap-1.5">
+            <h3 class="font-display font-bold text-2xl text-[#0f2410] lang-el">Ζητήστε Δωρεάν Εκτίμηση</h3>
+            <h3 class="font-display font-bold text-2xl text-[#0f2410] lang-en hidden">Request a Free Estimate</h3>
+            <p class="text-xs text-[#402b1c]/80 lang-el">
+              Συμπληρώστε τα στοιχεία σας και το αίτημα θα σταλεί απευθείας στο WhatsApp του Γιώργου για άμεση απάντηση.
+            </p>
+            <p class="text-xs text-[#402b1c]/80 lang-en hidden">
+              Fill in your details below and your inquiry will be sent directly to George on WhatsApp for a fast reply.
+            </p>
+          </div>
+
+          <form id="booking-form" class="flex flex-col gap-5" onsubmit="handleFormSubmit(event)">
+
+            <!-- Name & Phone -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="form-name" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-el">Ονοματεπώνυμο *</label>
+                <label for="form-name" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-en hidden">Your Name *</label>
+                <input type="text" id="form-name" required placeholder="π.χ. Νίκος Παπαδόπουλος"
+                  class="w-full bg-[#f9f7f4] border border-[#402b1c]/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#2c592e] transition-colors text-[#26170d]">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="form-phone" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-el">Τηλέφωνο *</label>
+                <label for="form-phone" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-en hidden">Phone Number *</label>
+                <input type="tel" id="form-phone" required placeholder="69X XXX XXXX"
+                  class="w-full bg-[#f9f7f4] border border-[#402b1c]/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#2c592e] transition-colors text-[#26170d]">
+              </div>
+            </div>
+
+            <!-- Area & Service -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="form-area" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-el">Περιοχή (Ερμιονίδα)</label>
+                <label for="form-area" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-en hidden">Location (Ermionida)</label>
+                <input type="text" id="form-area" placeholder="π.χ. Κρανίδι, Ερμιόνη, Πόρτο Χέλι..."
+                  class="w-full bg-[#f9f7f4] border border-[#402b1c]/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#2c592e] transition-colors text-[#26170d]">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="form-service" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-el">Υπηρεσία</label>
+                <label for="form-service" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-en hidden">Requested Service</label>
+                <select id="form-service"
+                  class="w-full bg-[#f9f7f4] border border-[#402b1c]/15 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#2c592e] transition-colors text-[#26170d] cursor-pointer">
+                  <option value="General">Γενική Εκτίμηση / Ερώτηση</option>
+                  <option value="Plot Clearing">Καθαρισμός Οικοπέδου & Αντιπυρική Προστασία</option>
+                  <option value="Rotary Tilling">Φρεζάρισμα & Προετοιμασία Εδάφους</option>
+                  <option value="Wood Chipping">Επιτόπιος Θρυμματισμός Κλαδιών</option>
+                  <option value="Pruning">Κλάδεμα Ελαιώνα & Δέντρων</option>
+                  <option value="Planting">Φύτευση & Μεσογειακοί Κήποι</option>
+                  <option value="Maintenance">Τακτική Συντήρηση Κήπου / Βίλας</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Details -->
+            <div class="flex flex-col gap-1.5">
+              <label for="form-details" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-el">Περιγραφή Χώρου / Μήνυμα</label>
+              <label for="form-details" class="text-xs font-bold text-[#0f2410] uppercase tracking-wider lang-en hidden">Property Details / Message</label>
+              <textarea id="form-details" rows="4"
+                placeholder="Περιγράψτε μας τον χώρο σας (κήπος ή οικόπεδο, περίπου τ.μ., δέντρα, αν θέλετε θρυμματισμό ή φρεζάρισμα)..."
+                class="w-full bg-[#f9f7f4] border border-[#402b1c]/15 rounded-xl p-4 text-sm focus:outline-none focus:border-[#2c592e] transition-colors text-[#26170d] resize-none"></textarea>
+            </div>
+
+            <!-- Validation Error -->
+            <div id="form-error"
+              class="hidden text-xs font-bold text-red-600 bg-red-50 border border-red-200 p-3 rounded-xl flex items-center gap-2">
+              <i class="ph ph-warning"></i>
+              <span class="lang-el">Παρακαλούμε συμπληρώστε το όνομα και το τηλέφωνό σας.</span>
+              <span class="lang-en hidden">Please fill in your name and phone number.</span>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit"
+              class="btn-whatsapp w-full py-4 rounded-xl text-center font-bold uppercase tracking-wider text-sm shadow-md mt-1 flex items-center justify-center gap-2.5 cursor-pointer">
+              <i class="ph-fill ph-whatsapp-logo text-xl"></i>
+              <span class="lang-el">Αποστολή Αιτήματος στο WhatsApp</span>
+              <span class="lang-en hidden">Send Request via WhatsApp</span>
+            </button>
+
+            <p class="text-[11px] text-center text-[#7c5c43]">
+              <span class="lang-el">Προτιμάτε τηλεφώνημα; Καλέστε απευθείας στο <a href="tel:+306947728664" class="font-bold text-[#1b381c] underline">694 772 8664</a>.</span>
+              <span class="lang-en hidden">Prefer a phone call? Call directly at <a href="tel:+306947728664" class="font-bold text-[#1b381c] underline">+30 694 772 8664</a>.</span>
+            </p>
+
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 1-CLICK WHATSAPP REFERRAL BANNER (Word-of-mouth magnet for Ermionida) -->
+    <div class="max-w-6xl mx-auto mt-14 reveal">
+      <div class="bg-[#0c1d0d] text-[#f7f4ee] rounded-3xl p-7 sm:p-9 border border-[#c9a55c]/30 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4 text-center md:text-left flex-col sm:flex-row">
+          <div class="w-14 h-14 rounded-2xl bg-[#c9a55c]/20 text-[#e4c680] flex items-center justify-center flex-shrink-0">
+            <i class="ph-bold ph-share-network text-3xl"></i>
+          </div>
+          <div class="flex flex-col gap-1">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white lang-el">
+              Έχετε φίλο ή γείτονα στην Ερμιονίδα με κήπο ή οικόπεδο;
+            </h3>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-white lang-en hidden">
+              Know a friend or neighbor in Ermionida with a garden or plot?
+            </h3>
+            <p class="text-xs sm:text-sm text-white/75 lang-el">
+              Προτείνετε τον Γιώργο (OrgaCare) με ένα κλικ — η καλύτερή μας διαφήμιση είναι ο κύκλος σας!
+            </p>
+            <p class="text-xs sm:text-sm text-white/75 lang-en hidden">
+              Recommend George (OrgaCare) in one tap — word of mouth is our greatest pride!
+            </p>
+          </div>
+        </div>
+
+        <a id="wa-share-btn" href="https://wa.me/?text=" target="_blank" rel="noopener noreferrer"
+          class="btn-gold px-6 py-3.5 rounded-xl font-extrabold uppercase tracking-wider text-xs flex items-center justify-center gap-2 whitespace-nowrap flex-shrink-0 shadow-md">
+          <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+          <span class="lang-el">Κοινοποίηση στο WhatsApp</span>
+          <span class="lang-en hidden">Share on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SUCCESS TOAST -->
+  <div id="success-toast"
+    class="fixed bottom-24 right-4 sm:bottom-6 sm:right-24 z-50 glass-card p-5 rounded-2xl border-2 border-[#25d366] shadow-2xl flex items-start gap-4 max-w-sm transform translate-y-[150%] opacity-0 pointer-events-none transition-all duration-500 ease-out">
+    <div class="w-10 h-10 rounded-full bg-[#25d366]/15 flex items-center justify-center text-[#1f9d55] flex-shrink-0">
+      <i class="ph-bold ph-check-circle text-2xl"></i>
+    </div>
+    <div class="flex flex-col gap-1 text-left">
+      <h4 class="font-display font-bold text-[#0f2410] text-sm lang-el">Άνοιξε το WhatsApp!</h4>
+      <h4 class="font-display font-bold text-[#0f2410] text-sm lang-en hidden">WhatsApp Ready!</h4>
+      <p class="text-xs text-[#402b1c]/90 lang-el">Πατήστε «Αποστολή» στο WhatsApp και ο Γιώργος θα επικοινωνήσει άμεσα μαζί σας.</p>
+      <p class="text-xs text-[#402b1c]/90 lang-en hidden">Hit "Send" in WhatsApp and George will get back to you right away.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#0f2410] text-[#f9f7f4]/70 pt-16 pb-28 sm:pb-14 px-6 md:px-12 border-t border-white/5 relative">
+    <div class="max-w-7xl mx-auto w-full flex flex-col gap-12">
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+
+        <!-- Column 1: Brand Info (5 Cols) -->
+        <div class="md:col-span-5 flex flex-col gap-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-lg bg-[#f9f7f4] flex items-center justify-center p-1">
+              <img src="assets/orgacare_icon.png" alt="OrgaCare logo" class="w-full h-full object-contain">
+            </div>
+            <span class="font-display font-extrabold text-lg tracking-wider text-white">OrgaCare</span>
+          </div>
+          <p class="text-xs text-[#f9f7f4]/75 leading-relaxed max-w-sm lang-el">
+            Βιολογική φροντίδα κήπων, καθαρισμοί οικοπέδων, φρεζάρισμα, κλάδεμα και επιτόπιος θρυμματισμός κλαδιών στην Ερμιονίδα Αργολίδας. 0% χημικά — μόνο ό,τι δίνει η φύση.
+          </p>
+          <p class="text-xs text-[#f9f7f4]/75 leading-relaxed max-w-sm lang-en hidden">
+            100% organic garden care, plot clearing, rotary tilling, pruning, and on-site wood chipping in Ermionida, Argolida. Zero chemicals — only what nature provides.
+          </p>
+        </div>
+
+        <!-- Column 2: Services (4 Cols) -->
+        <div class="md:col-span-4 flex flex-col gap-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white lang-el">Υπηρεσίες</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white lang-en hidden">Our Services</h4>
+          <ul class="flex flex-col gap-2 text-xs">
+            <li><a href="#services" class="hover:text-white transition-colors"><span class="lang-el">Καθαρισμός Οικοπέδων & Αντιπυρική Προστασία</span><span class="lang-en hidden">Plot Clearing & Fire Prevention</span></a></li>
+            <li><a href="#services" class="hover:text-white transition-colors"><span class="lang-el">Φρεζάρισμα & Προετοιμασία Εδάφους</span><span class="lang-en hidden">Rotary Tilling & Soil Prep</span></a></li>
+            <li><a href="#services" class="hover:text-white transition-colors"><span class="lang-el">Επιτόπιος Θρυμματισμός Κλαδιών</span><span class="lang-en hidden">On-Site Wood Chipping</span></a></li>
+            <li><a href="#services" class="hover:text-white transition-colors"><span class="lang-el">Κλάδεμα Ελαιώνων & Δέντρων</span><span class="lang-en hidden">Olive Grove & Tree Pruning</span></a></li>
+            <li><a href="#services" class="hover:text-white transition-colors"><span class="lang-el">Συντήρηση Κήπων & Εξοχικών</span><span class="lang-en hidden">Garden & Villa Maintenance</span></a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Direct Contacts (3 Cols) -->
+        <div class="md:col-span-3 flex flex-col gap-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white lang-el">Επικοινωνία</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-white lang-en hidden">Direct Contact</h4>
+          <ul class="flex flex-col gap-2.5 text-xs">
+            <li>
+              <a href="tel:+306947728664" class="hover:text-white transition-colors flex items-center gap-2">
+                <i class="ph-bold ph-phone text-[#93bfa3]"></i> +30 694 772 8664
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/306947728664" target="_blank" rel="noopener noreferrer" class="wa-dynamic-link hover:text-white transition-colors flex items-center gap-2">
+                <i class="ph-bold ph-whatsapp-logo text-[#93bfa3]"></i>
+                <span class="lang-el">Μήνυμα στο WhatsApp</span>
+                <span class="lang-en hidden">WhatsApp Chat</span>
+              </a>
+            </li>
+            <li>
+              <a href="viber://chat?number=%2B306947728664" class="hover:text-white transition-colors flex items-center gap-2">
+                <i class="ph-bold ph-chat-circle-dots text-[#93bfa3]"></i>
+                <span class="lang-el">Μήνυμα στο Viber</span>
+                <span class="lang-en hidden">Viber Chat</span>
+              </a>
+            </li>
+            <li class="flex items-center gap-2 text-[#f9f7f4]/65">
+              <i class="ph-bold ph-map-pin text-[#93bfa3]"></i>
+              <span class="lang-el">Ερμιονίδα, Αργολίδα</span>
+              <span class="lang-en hidden">Ermionida, Argolida</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] font-medium text-[#f9f7f4]/55">
+        <span class="lang-el">&copy; 2026 OrgaCare — Ερμιονίδα Αργολίδας. Όλα τα δικαιώματα διατηρούνται.</span>
+        <span class="lang-en hidden">&copy; 2026 OrgaCare — Ermionida, Argolida. All Rights Reserved.</span>
+        <span class="lang-el">100% Βιολογική Σχολή • 0% Χημικά</span>
+        <span class="lang-en hidden">100% Organic School • 0% Chemicals</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CONVERSION BAR (Call + WhatsApp in 1 Tap) -->
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#f9f7f4]/95 backdrop-blur-lg border-t border-[#402b1c]/10 px-4 py-2.5 flex items-center gap-3 shadow-[0_-8px_25px_rgba(15,36,16,0.12)]">
+    <a href="tel:+306947728664"
+      class="flex-1 btn-primary py-3 rounded-xl flex items-center justify-center gap-2 text-xs font-extrabold uppercase tracking-wider">
+      <i class="ph-bold ph-phone-call text-base"></i>
+      <span class="lang-el">Κλήση</span>
+      <span class="lang-en hidden">Call</span>
+    </a>
+    <a href="https://wa.me/306947728664" target="_blank" rel="noopener noreferrer"
+      class="wa-dynamic-link flex-1 btn-whatsapp py-3 rounded-xl flex items-center justify-center gap-2 text-xs font-extrabold uppercase tracking-wider shadow-sm">
+      <i class="ph-fill ph-whatsapp-logo text-lg"></i>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- BACK TO TOP FLOATING BUTTON (Desktop / Tablet) -->
+  <button id="back-to-top"
+    class="hidden sm:flex fixed bottom-6 right-6 z-40 bg-[#1b381c] text-[#f9f7f4] w-12 h-12 rounded-xl items-center justify-center shadow-2xl border border-[#93bfa3]/30 hover:bg-[#2c592e] transition-all duration-300 transform scale-0 opacity-0 pointer-events-none cursor-pointer group"
+    aria-label="Επιστροφή στην κορυφή">
+    <i class="ph-bold ph-arrow-up text-lg group-hover:-translate-y-1 transition-transform"></i>
+  </button>
+
+  <!-- MAIN JAVASCRIPT ENGINE -->
+  <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,333 @@
+/* 
+ * OrgaCare — Βιολογική Φροντίδα Κήπων & Οικοπέδων | Ερμιονίδα Αργολίδας
+ * Boutique Mediterranean Luxury & Organic Craft Stylesheet
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+
+@theme {
+  --color-forest-dark: var(--forest-dark);
+  --color-forest-medium: var(--forest-medium);
+  --color-forest-light: var(--forest-light);
+  --color-forest-accent: var(--forest-accent);
+  --color-earth-dark: var(--earth-dark);
+  --color-earth-medium: var(--earth-medium);
+  --color-earth-light: var(--earth-light);
+  --color-warm-beige: var(--warm-beige);
+  --color-warm-cream: var(--warm-cream);
+  --color-accent-gold: var(--accent-gold);
+  --color-accent-sage: var(--accent-sage);
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+:root {
+  --forest-dark: #0c1d0d;
+  --forest-medium: #173318;
+  --forest-light: #274f29;
+  --forest-accent: #48804a;
+  
+  --earth-dark: #22150c;
+  --earth-medium: #3d291a;
+  --earth-light: #7c5c43;
+  --earth-pale: #bca89a;
+  
+  --warm-beige: #f7f4ee;
+  --warm-cream: #ece4d8;
+  --accent-gold: #c9a55c;
+  --accent-gold-hover: #b38e44;
+  --accent-sage: #97c2a6;
+
+  --transition-premium: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--warm-beige);
+  color: var(--earth-dark);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Tactile Organic Linen Paper Texture (Subtle, Ultra-Lightweight SVG) */
+.organic-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--warm-beige);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--earth-pale);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--earth-light);
+}
+
+/* --- Adaptive Glassmorphism Navigation --- */
+.glass-nav {
+  background: rgba(247, 244, 238, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(44, 29, 17, 0.08);
+  box-shadow: 0 4px 20px rgba(12, 29, 13, 0.06);
+}
+
+/* --- Luxury Tactile Cards --- */
+.glass-card {
+  background: #ffffff;
+  border: 1px solid rgba(64, 43, 28, 0.09);
+  box-shadow: 0 12px 32px -14px rgba(15, 36, 16, 0.08),
+              0 1px 3px rgba(44, 29, 17, 0.04);
+  transition: var(--transition-premium);
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(201, 165, 92, 0.45);
+  box-shadow: 0 24px 48px -16px rgba(15, 36, 16, 0.14),
+              0 2px 8px rgba(201, 165, 92, 0.08);
+}
+
+.dark-glass-card {
+  background: rgba(12, 29, 13, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 55px -12px rgba(0, 0, 0, 0.42);
+  transition: var(--transition-premium);
+}
+
+/* --- Premium Buttons --- */
+.btn-primary {
+  position: relative;
+  background-color: var(--forest-medium);
+  color: var(--warm-beige);
+  overflow: hidden;
+  transition: var(--transition-fast);
+  z-index: 1;
+}
+
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, var(--forest-light), var(--forest-medium));
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: -1;
+}
+
+.btn-primary:hover::before {
+  opacity: 1;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -6px rgba(15, 36, 16, 0.45);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #d4b068 0%, #b89146 100%);
+  color: #0c1d0d;
+  transition: var(--transition-fast);
+}
+
+.btn-gold:hover {
+  filter: brightness(1.06);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px -6px rgba(201, 165, 92, 0.55);
+}
+
+.btn-whatsapp {
+  background-color: #1f9d55;
+  color: #ffffff;
+  transition: var(--transition-fast);
+}
+
+.btn-whatsapp:hover {
+  background-color: #198547;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px -6px rgba(31, 157, 85, 0.45);
+}
+
+/* --- Scroll Reveal Animations --- */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- Interactive Eco-Cycle Styling --- */
+.cycle-node {
+  transition: var(--transition-premium);
+  cursor: pointer;
+}
+
+.cycle-node.active {
+  transform: scale(1.08);
+  border-color: var(--accent-gold);
+  box-shadow: 0 0 28px rgba(201, 165, 92, 0.38);
+}
+
+.spinning-circle {
+  animation: slow-rotate 42s linear infinite;
+  transform-origin: center;
+}
+
+.reverse-spinning {
+  animation: reverse-rotate 60s linear infinite;
+  transform-origin: center;
+}
+
+/* Custom Text Underlines */
+.underline-natural {
+  position: relative;
+}
+
+.underline-natural::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2.5px;
+  background: var(--accent-gold);
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.underline-natural:hover::after,
+.underline-natural.nav-active::after {
+  transform: scaleX(1);
+}
+
+/* Footprint Calculator Custom Range */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.22);
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  border: 4px solid var(--warm-beige);
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: var(--accent-sage);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent-gold);
+  border: 4px solid var(--warm-beige);
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/* --- FAQ Accordion --- */
+.faq-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faq-item.open .faq-content {
+  grid-template-rows: 1fr;
+}
+
+.faq-item.open .faq-chevron {
+  transform: rotate(180deg);
+}
+
+/* --- CSS Animations --- */
+@keyframes slow-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes reverse-rotate {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+.fade-transition {
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1), transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.fade-hidden {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.pulse-glow {
+  box-shadow: 0 0 0 0 rgba(151, 194, 166, 0.55);
+  animation: pulse-ring 2.5s infinite;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(151, 194, 166, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(151, 194, 166, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(151, 194, 166, 0); }
+}
+
+.bg-nature-parallax {
+  animation: organic-pan 45s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+@keyframes organic-pan {
+  0% { transform: scale(1.02) translate(0px, 0px); }
+  50% { transform: scale(1.08) translate(-8px, -5px); }
+  100% { transform: scale(1.03) translate(6px, 4px); }
+}
+
+/* Accessibility: Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .spinning-circle,
+  .reverse-spinning,
+  .bg-nature-parallax,
+  .pulse-glow {
+    animation: none !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
