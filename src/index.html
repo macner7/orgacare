@@ -316,8 +316,14 @@
           </p>
 
           <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+            <!-- EL on phones/tablets: Viber · EL on desktop + EN: WhatsApp (viber:// needs the app installed) -->
+            <a href="viber://chat?number=%2B306947728664"
+              class="lang-el lg:hidden btn btn-gold px-8 py-4 text-[15px] w-full sm:w-auto">
+              <i class="ph-fill ph-chat-circle-dots text-xl"></i>
+              <span>Δωρεάν εκτίμηση στο Viber</span>
+            </a>
             <a href="https://wa.me/306947728664" target="_blank" rel="noopener noreferrer"
-              class="wa-dynamic-link btn btn-gold px-8 py-4 text-[15px] w-full sm:w-auto">
+              class="wa-dynamic-link hidden lg:inline-flex btn btn-gold px-8 py-4 text-[15px] w-full sm:w-auto" data-en-class="wa-dynamic-link btn btn-gold px-8 py-4 text-[15px] w-full sm:w-auto">
               <i class="ph-fill ph-whatsapp-logo text-xl"></i>
               <span class="lang-el">Δωρεάν εκτίμηση στο WhatsApp</span>
               <span class="lang-en hidden">Free estimate on WhatsApp</span>
