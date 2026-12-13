@@ -113,7 +113,7 @@
           <img src="assets/img/orgacare-icon.webp" alt="" width="40" height="40" class="w-9 h-9 sm:w-10 sm:h-10 object-contain flex-shrink-0">
           <span class="flex flex-col leading-none min-w-0">
             <span class="font-serif font-semibold text-lg sm:text-xl text-forest-900">OrgaCare</span>
-            <span class="text-[10px] sm:text-[11px] text-earth-500 mt-1 truncate lg:hidden xl:block">Ερμιονίδα · Βιολογική φροντίδα</span>
+            <span class="text-[10px] sm:text-[11px] text-earth-500 mt-1 truncate">Ερμιονίδα · Βιολογική φροντίδα</span>
             
           </span>
         </a>
@@ -133,38 +133,94 @@
             <a href="en/" hreflang="en" lang="en" class="px-2.5 py-1 rounded-full text-earth-700/70 hover:text-forest-800" aria-current="false">EN</a>
           </div>
 
-          <a href="tel:+306947728664" class="hidden sm:flex lg:hidden w-10 h-10 rounded-full bg-forest-800/8 text-forest-800 items-center justify-center hover:bg-forest-800/15 transition-colors" aria-label="Τηλέφωνο 694 772 8664">
+          <a href="tel:+306947728664" class="hidden sm:flex w-10 h-10 rounded-full bg-forest-800/8 text-forest-800 items-center justify-center hover:bg-forest-800/15 transition-colors" aria-label="Τηλέφωνο 694 772 8664">
             <i class="ph ph-phone text-lg"></i>
           </a>
 
-          <a href="#contact" class="hidden lg:inline-flex btn btn-forest px-4 xl:px-5 py-2.5 text-[13px] whitespace-nowrap">
-            <span>Δωρεάν εκτίμηση</span>
-          </a>
-
-          <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 text-forest-900" aria-label="Μενού">
-            <span class="w-6 h-0.5 bg-current rounded transition-transform duration-300 origin-center" id="nav-line-1"></span>
-            <span class="w-6 h-0.5 bg-current rounded transition-opacity duration-300" id="nav-line-2"></span>
-            <span class="w-6 h-0.5 bg-current rounded transition-transform duration-300 origin-center" id="nav-line-3"></span>
+          <button id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden w-10 h-10 -mr-1 flex flex-col items-end justify-center gap-[6px] text-forest-900" aria-label="Άνοιγμα μενού">
+            <span class="w-6 h-[1.5px] bg-current rounded"></span>
+            <span class="w-4 h-[1.5px] bg-current rounded"></span>
+            <span class="w-6 h-[1.5px] bg-current rounded"></span>
           </button>
         </div>
       </div>
     </nav>
 
-    <!-- Mobile drawer -->
-    <div id="mobile-menu" inert="" aria-hidden="true" class="fixed inset-0 top-[68px] bg-cream z-40 translate-x-full transition-transform duration-500 ease-in-out lg:hidden flex flex-col p-8 justify-between overflow-y-auto">
-      <ul class="flex flex-col gap-5 font-serif text-3xl text-forest-900">
-        <li><a href="#services" class="mobile-link flex items-center justify-between"><span>Υπηρεσίες</span><i class="ph ph-arrow-right text-lg text-gold"></i></a></li>
-        <li><a href="#care" class="mobile-link flex items-center justify-between"><span>Φροντίδα βίλας</span><i class="ph ph-arrow-right text-lg text-gold"></i></a></li>
-        <li><a href="#about" class="mobile-link flex items-center justify-between"><span>Ο Γιώργος</span><i class="ph ph-arrow-right text-lg text-gold"></i></a></li>
-        <li><a href="#process" class="mobile-link flex items-center justify-between"><span>Πώς δουλεύουμε</span><i class="ph ph-arrow-right text-lg text-gold"></i></a></li>
-        <li><a href="#seasons" class="mobile-link flex items-center justify-between"><span>Εποχές</span><i class="ph ph-arrow-right text-lg text-gold"></i></a></li>
-        <li><a href="#faq" class="mobile-link flex items-center justify-between"><span>Ερωτήσεις</span><i class="ph ph-arrow-right text-lg text-gold"></i></a></li>
-      </ul>
-      <div class="flex flex-col gap-3 pt-8 pb-16">
-        <a href="#contact" class="mobile-link btn btn-forest w-full py-4 text-sm">
-          <span>Δωρεάν εκτίμηση</span>
+    <!-- Mobile menu (full-screen overlay) -->
+    <div id="mobile-menu" inert="" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Μενού" class="mobile-menu lg:hidden organic-grain">
+      <div class="flex items-center justify-between px-4 sm:px-8 py-3.5">
+        <a href="#hero" class="mobile-link flex items-center gap-2">
+          <img src="assets/img/orgacare-icon.webp" alt="" width="40" height="40" class="w-9 h-9 object-contain">
+          <span class="font-serif font-semibold text-lg text-cream">OrgaCare</span>
         </a>
-        <a href="tel:+306947728664" class="text-center font-semibold text-forest-800 py-2">+30 694 772 8664</a>
+        <button id="menu-close" type="button" class="w-10 h-10 -mr-1 rounded-full border border-cream/20 text-cream flex items-center justify-center hover:border-gold-light hover:text-gold-light transition-colors" aria-label="Κλείσιμο μενού">
+          <i class="ph ph-x text-lg"></i>
+        </button>
+      </div>
+
+      <nav class="flex-1 overflow-y-auto px-6 sm:px-8 pt-4" aria-label="Ενότητες">
+        <ul class="flex flex-col">
+          <li style="--i:0">
+            <a href="#services" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">01</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Υπηρεσίες</span></span>
+            </a>
+          </li>
+          <li style="--i:1">
+            <a href="#care" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">02</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Φροντίδα βίλας</span></span>
+            </a>
+          </li>
+          <li style="--i:2">
+            <a href="#about" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">03</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Ο Γιώργος</span></span>
+            </a>
+          </li>
+          <li style="--i:3">
+            <a href="#process" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">04</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Πώς δουλεύουμε</span></span>
+            </a>
+          </li>
+          <li style="--i:4">
+            <a href="#seasons" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">05</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Εποχές</span></span>
+            </a>
+          </li>
+          <li style="--i:5">
+            <a href="#faq" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">06</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Ερωτήσεις</span></span>
+            </a>
+          </li>
+          <li style="--i:6">
+            <a href="#contact" class="mobile-link group flex items-baseline gap-5 py-3.5 border-b border-cream/10">
+              <span class="font-serif italic text-sm text-gold/80 w-6">07</span>
+              <span class="font-serif text-[1.85rem] leading-tight text-cream group-hover:text-gold-light transition-colors"><span>Επικοινωνία</span></span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-footer px-6 sm:px-8 pt-5 pb-8 flex flex-col gap-4">
+        <div class="grid grid-cols-2 gap-3">
+          <a href="tel:+306947728664" class="btn btn-ghost-light py-3.5 text-sm">
+            <i class="ph ph-phone text-base"></i><span>Κλήση</span>
+          </a>
+          <a href="https://wa.me/306947728664" target="_blank" rel="noopener noreferrer" class="wa-dynamic-link btn btn-whatsapp py-3.5 text-sm">
+            <i class="ph-fill ph-whatsapp-logo text-lg"></i><span>WhatsApp</span>
+          </a>
+        </div>
+        <div class="flex items-center justify-between text-xs text-cream/60">
+          <span>Ερμιόνη · Πόρτο Χέλι · Κρανίδι</span>
+          <span class="flex items-center gap-3 font-semibold">
+            <a href="./" hreflang="el" lang="el" class="text-gold-light">ΕΛ</a>
+            <a href="en/" hreflang="en" lang="en" class="hover:text-cream">EN</a>
+          </span>
+        </div>
       </div>
     </div>
   </header>

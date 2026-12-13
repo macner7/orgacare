@@ -54,39 +54,49 @@ function initWhatsAppLinks() {
    ========================================================================== */
 function initMobileMenu() {
   const menuBtn = document.getElementById('menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const line1 = document.getElementById('nav-line-1');
-  const line2 = document.getElementById('nav-line-2');
-  const line3 = document.getElementById('nav-line-3');
-  if (!menuBtn || !mobileMenu) return;
+  const closeBtn = document.getElementById('menu-close');
+  const menu = document.getElementById('mobile-menu');
+  if (!menuBtn || !menu) return;
 
-  const isOpen = () => mobileMenu.classList.contains('translate-x-0');
+  const isOpen = () => menu.classList.contains('is-open');
 
-  function setOpen(open) {
-    mobileMenu.classList.toggle('translate-x-0', open);
-    mobileMenu.classList.toggle('translate-x-full', !open);
-    line1.classList.toggle('rotate-45', open);
-    line1.classList.toggle('translate-y-2', open);
-    line2.classList.toggle('opacity-0', open);
-    line3.classList.toggle('-rotate-45', open);
-    line3.classList.toggle('-translate-y-2', open);
-    document.body.style.overflow = open ? 'hidden' : '';
+  function setOpen(open, { returnFocus = true } = {}) {
+    menu.classList.toggle('is-open', open);
+    menu.setAttribute('aria-hidden', String(!open));
     menuBtn.setAttribute('aria-expanded', String(open));
-    mobileMenu.setAttribute('aria-hidden', String(!open));
-    if (open) mobileMenu.removeAttribute('inert');
-    else mobileMenu.setAttribute('inert', '');
+    document.documentElement.style.overflow = open ? 'hidden' : '';
+    if (open) {
+      menu.removeAttribute('inert');
+      setTimeout(() => closeBtn?.focus(), 50);
+    } else {
+      menu.setAttribute('inert', '');
+      if (returnFocus) menuBtn.focus();
+    }
   }
 
-  menuBtn.addEventListener('click', () => setOpen(!isOpen()));
-  document.querySelectorAll('.mobile-link').forEach((link) => {
-    link.addEventListener('click', () => isOpen() && setOpen(false));
+  menuBtn.addEventListener('click', () => setOpen(true));
+  closeBtn?.addEventListener('click', () => setOpen(false));
+
+  // Navigating closes the menu; the browser then scrolls to the section
+  menu.querySelectorAll('.mobile-link').forEach((link) => {
+    link.addEventListener('click', () => setOpen(false, { returnFocus: false }));
   });
+
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && isOpen()) {
-      setOpen(false);
-      menuBtn.focus();
+    if (!isOpen()) return;
+    if (e.key === 'Escape') setOpen(false);
+    if (e.key === 'Tab') {
+      // keep keyboard focus inside the open menu
+      const focusables = [...menu.querySelectorAll('a[href], button')];
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
+
+  // Close if the viewport grows to desktop while open
+  window.matchMedia('(min-width: 1024px)').addEventListener?.('change', (e) => e.matches && isOpen() && setOpen(false, { returnFocus: false }));
 }
 
 /* ==========================================================================
