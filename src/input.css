@@ -190,14 +190,20 @@ p {
     box-shadow: 0 14px 30px -12px rgba(31, 157, 85, 0.55);
   }
 
+  /* Viber in the site palette: outlined forest button, only the icon keeps a muted Viber violet */
   .btn-viber {
-    background-color: #7360f2;
-    color: #fff;
+    background-color: #fff;
+    color: var(--color-forest-800);
+    border: 1px solid rgba(27, 56, 28, 0.25);
+  }
+
+  .btn-viber i {
+    color: #6d5bd0;
   }
 
   .btn-viber:hover {
-    background-color: #5e4bd9;
-    box-shadow: 0 14px 30px -12px rgba(115, 96, 242, 0.55);
+    border-color: var(--color-forest-700);
+    box-shadow: 0 14px 30px -12px rgba(15, 36, 16, 0.3);
   }
 
   .btn-ghost-light {
