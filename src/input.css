@@ -33,13 +33,14 @@
 :root {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
+  overflow-x: clip;
 }
 
 body {
   font-family: var(--font-sans);
   background-color: var(--color-cream);
   color: var(--color-earth-900);
-  overflow-x: hidden;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -143,78 +144,80 @@ p {
   transform: scaleX(1);
 }
 
-/* ---------- Buttons ---------- */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  border-radius: 999px;
-  font-weight: 600;
-  letter-spacing: 0.01em;
-  transition: transform 0.25s var(--ease-premium), box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
-}
+/* ---------- Buttons (in @layer components so Tailwind utilities like `hidden` / `lg:inline-flex` win) ---------- */
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    border-radius: 999px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    transition: transform 0.25s var(--ease-premium), box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+  }
 
-.btn:hover {
-  transform: translateY(-2px);
-}
+  .btn:hover {
+    transform: translateY(-2px);
+  }
 
-.btn-gold {
-  background: linear-gradient(135deg, #d9b872 0%, #b89146 100%);
-  color: var(--color-forest-950);
-}
+  .btn-gold {
+    background: linear-gradient(135deg, #d9b872 0%, #b89146 100%);
+    color: var(--color-forest-950);
+  }
 
-.btn-gold:hover {
-  box-shadow: 0 14px 30px -10px rgba(201, 165, 92, 0.65);
-}
+  .btn-gold:hover {
+    box-shadow: 0 14px 30px -10px rgba(201, 165, 92, 0.65);
+  }
 
-.btn-forest {
-  background: var(--color-forest-800);
-  color: var(--color-cream);
-}
+  .btn-forest {
+    background: var(--color-forest-800);
+    color: var(--color-cream);
+  }
 
-.btn-forest:hover {
-  background: var(--color-forest-700);
-  box-shadow: 0 14px 30px -12px rgba(15, 36, 16, 0.5);
-}
+  .btn-forest:hover {
+    background: var(--color-forest-700);
+    box-shadow: 0 14px 30px -12px rgba(15, 36, 16, 0.5);
+  }
 
-.btn-whatsapp {
-  background-color: var(--color-whatsapp);
-  color: #fff;
-}
+  .btn-whatsapp {
+    background-color: var(--color-whatsapp);
+    color: #fff;
+  }
 
-.btn-whatsapp:hover {
-  background-color: #198547;
-  box-shadow: 0 14px 30px -12px rgba(31, 157, 85, 0.55);
-}
+  .btn-whatsapp:hover {
+    background-color: #198547;
+    box-shadow: 0 14px 30px -12px rgba(31, 157, 85, 0.55);
+  }
 
-.btn-ghost-light {
-  border: 1px solid rgba(247, 244, 238, 0.35);
-  color: var(--color-cream);
-}
+  .btn-ghost-light {
+    border: 1px solid rgba(247, 244, 238, 0.35);
+    color: var(--color-cream);
+  }
 
-.btn-ghost-light:hover {
-  border-color: var(--color-gold-light);
-  color: var(--color-gold-light);
-}
+  .btn-ghost-light:hover {
+    border-color: var(--color-gold-light);
+    color: var(--color-gold-light);
+  }
 
-.link-arrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-weight: 600;
-  font-size: 0.875rem;
-  color: var(--color-forest-800);
-  border-bottom: 1px solid rgba(27, 56, 28, 0.25);
-  padding-bottom: 2px;
-  transition: color 0.2s ease, border-color 0.2s ease, gap 0.3s var(--ease-premium);
-  cursor: pointer;
-}
+  .link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--color-forest-800);
+    border-bottom: 1px solid rgba(27, 56, 28, 0.25);
+    padding-bottom: 2px;
+    transition: color 0.2s ease, border-color 0.2s ease, gap 0.3s var(--ease-premium);
+    cursor: pointer;
+  }
 
-.link-arrow:hover {
-  color: var(--color-gold-dark);
-  border-color: var(--color-gold);
-  gap: 0.75rem;
+  .link-arrow:hover {
+    color: var(--color-gold-dark);
+    border-color: var(--color-gold);
+    gap: 0.75rem;
+  }
 }
 
 /* ---------- Arch frame (Mediterranean doorway) ---------- */
@@ -250,6 +253,21 @@ p {
 
 .season-card.is-now {
   border-top-color: var(--color-gold);
+}
+
+@media (max-width: 639px) {
+  /* Only collapse when JS runs (it marks the current season and wires the toggle) */
+  .js #seasons-grid:not(.show-all) .season-card:not(.is-now) {
+    display: none;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* ---------- Scroll reveal (only hidden while JS runs, so content shows without JS) ---------- */
@@ -453,4 +471,9 @@ input[type="range"]::-moz-range-thumb {
   .hero-card-caption {
     animation: none !important;
   }
+}
+
+/* Controls that only work with JS */
+html:not(.js) .js-only {
+  display: none !important;
 }

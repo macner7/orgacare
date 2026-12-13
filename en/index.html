@@ -106,15 +106,15 @@
 
   <!-- ============================== HEADER ============================== -->
   <header class="fixed top-0 inset-x-0 z-50">
-    <nav class="site-nav px-5 sm:px-8 lg:px-10 py-3.5" aria-label="Main navigation">
-      <div class="max-w-7xl mx-auto flex items-center justify-between gap-6">
+    <nav class="site-nav px-4 sm:px-8 lg:px-10 py-3.5" aria-label="Main navigation">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-3 sm:gap-6">
 
-        <a href="#hero" class="flex items-center gap-2.5 flex-shrink-0">
-          <img src="../assets/img/orgacare-icon.webp" alt="" width="40" height="40" class="w-10 h-10 object-contain">
-          <span class="flex flex-col leading-none">
-            <span class="font-serif font-semibold text-xl text-forest-900">OrgaCare</span>
+        <a href="#hero" class="flex items-center gap-2 sm:gap-2.5 min-w-0">
+          <img src="../assets/img/orgacare-icon.webp" alt="" width="40" height="40" class="w-9 h-9 sm:w-10 sm:h-10 object-contain flex-shrink-0">
+          <span class="flex flex-col leading-none min-w-0">
+            <span class="font-serif font-semibold text-lg sm:text-xl text-forest-900">OrgaCare</span>
             
-            <span class="text-[11px] text-earth-500 mt-1 lg:hidden xl:block">Ermionida · Organic care</span>
+            <span class="text-[10px] sm:text-[11px] text-earth-500 mt-1 truncate lg:hidden xl:block">Ermionida · Organic care</span>
           </span>
         </a>
 
@@ -172,15 +172,15 @@
   <main id="main">
 
     <!-- ============================== HERO ============================== -->
-    <section id="hero" class="relative bg-forest-950 text-cream overflow-hidden pt-32 pb-20 sm:pt-40 lg:pt-44 lg:pb-28 px-6 md:px-12">
+    <section id="hero" class="relative bg-forest-950 text-cream overflow-hidden pt-24 pb-12 sm:pt-36 lg:pt-44 lg:pb-28 px-6 md:px-12">
       <!-- Subtle backdrop (kept dim until real photography is available) -->
       <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
         <img src="../assets/img/olive-grove-bg.webp" alt="" width="1024" height="1024" srcset="../assets/img/olive-grove-bg-800.webp 800w, ../assets/img/olive-grove-bg.webp 1024w" sizes="100vw" fetchpriority="high" decoding="async" class="w-full h-full object-cover opacity-[0.16] bg-drift">
         <div class="absolute inset-0 bg-gradient-to-b from-forest-950/40 via-forest-950/70 to-forest-950"></div>
       </div>
 
-      <div class="relative max-w-7xl mx-auto grid lg:grid-cols-12 gap-14 lg:gap-10 items-center">
-        <div class="lg:col-span-7 flex flex-col gap-8">
+      <div class="relative max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-10 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-5 sm:gap-8">
           <p class="eyebrow eyebrow-light">
             
             <span>Ermioni · Porto Heli · Kranidi</span>
@@ -211,7 +211,7 @@
 
         <!-- Featured olive card (large, slow breathing zoom + soft fades) -->
         <figure class="lg:col-span-5 flex justify-center lg:justify-end">
-          <div class="hero-card group relative w-full max-w-[460px] aspect-[4/5] rounded-[2rem] overflow-hidden border border-gold/40 shadow-2xl bg-forest-800">
+          <div class="hero-card group relative w-full max-w-[460px] aspect-[4/3] sm:aspect-[4/5] rounded-[2rem] overflow-hidden border border-gold/40 shadow-2xl bg-forest-800">
             <img src="../assets/img/ancient-olive.webp" alt="Ancient olive tree in Ermionida" width="840" height="840" sizes="(min-width: 1024px) 460px, 92vw" srcset="../assets/img/ancient-olive-480.webp 480w, ../assets/img/ancient-olive.webp 840w" decoding="async" class="hero-card-img absolute inset-0 w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-forest-950/95 via-forest-950/25 to-transparent"></div>
 
@@ -237,7 +237,7 @@
     <!-- ============================== TRUST STRIP ============================== -->
     <section aria-label="Why OrgaCare" class="bg-sand border-b border-earth-700/10 px-6 md:px-12">
       <ul class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-earth-700/10">
-        <li class="flex items-start gap-4 py-7 lg:px-7 lg:first:pl-0">
+        <li class="flex items-start gap-4 py-4 sm:py-5 lg:py-7 lg:px-7 lg:first:pl-0">
           <i class="ph ph-user-circle text-2xl text-forest-700 mt-0.5"></i>
           <div>
             
@@ -246,7 +246,7 @@
             <p class="text-sm text-earth-700/80 mt-1">One person, one point of contact — from estimate to finish.</p>
           </div>
         </li>
-        <li class="flex items-start gap-4 py-7 lg:px-7">
+        <li class="flex items-start gap-4 py-4 sm:py-5 lg:py-7 lg:px-7">
           <i class="ph ph-leaf text-2xl text-forest-700 mt-0.5"></i>
           <div>
             
@@ -255,7 +255,7 @@
             <p class="text-sm text-earth-700/80 mt-1">Safe for children, pets and bees.</p>
           </div>
         </li>
-        <li class="flex items-start gap-4 py-7 lg:px-7">
+        <li class="flex items-start gap-4 py-4 sm:py-5 lg:py-7 lg:px-7">
           <i class="ph ph-recycle text-2xl text-forest-700 mt-0.5"></i>
           <div>
             
@@ -264,7 +264,7 @@
             <p class="text-sm text-earth-700/80 mt-1">Branches chipped on-site with our own machinery.</p>
           </div>
         </li>
-        <li class="flex items-start gap-4 py-7 lg:px-7">
+        <li class="flex items-start gap-4 py-4 sm:py-5 lg:py-7 lg:px-7">
           <i class="ph ph-map-pin text-2xl text-forest-700 mt-0.5"></i>
           <div>
             
@@ -277,10 +277,10 @@
     </section>
 
     <!-- ============================== SERVICES ============================== -->
-    <section id="services" class="py-24 lg:py-32 px-6 md:px-12">
+    <section id="services" class="py-14 sm:py-20 lg:py-32 px-6 md:px-12">
       <div class="max-w-7xl mx-auto">
 
-        <div class="grid lg:grid-cols-12 gap-8 items-end mb-14 reveal">
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-end mb-8 md:mb-14 reveal">
           <div class="lg:col-span-7 flex flex-col gap-5">
             <p class="eyebrow"><span>Services</span></p>
             <h2 class="display text-4xl sm:text-5xl text-forest-900">
@@ -294,21 +294,21 @@
           </p>
         </div>
 
-        <!-- Image triptych -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-20 reveal">
-          <figure class="media-zoom relative aspect-[4/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden">
+        <!-- Image triptych (1-row horizontal swipe on mobile, 3-col grid on md+) -->
+        <div class="flex overflow-x-auto snap-x snap-mandatory no-scrollbar gap-4 -mx-6 px-6 md:mx-0 md:px-0 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible mb-10 md:mb-20 reveal">
+          <figure class="media-zoom flex-shrink-0 w-[72vw] sm:w-[52vw] md:w-auto snap-start relative aspect-[4/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden">
             <img src="../assets/img/garden-cultivation.webp" alt="Organic garden in Ermionida" width="900" height="502" loading="lazy" decoding="async" class="w-full h-full object-cover">
             <figcaption class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-forest-950/85 to-transparent text-white font-serif text-xl">
               <span>Gardens &amp; villas</span>
             </figcaption>
           </figure>
-          <figure class="media-zoom relative aspect-[4/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden md:mt-12">
+          <figure class="media-zoom flex-shrink-0 w-[72vw] sm:w-[52vw] md:w-auto snap-start relative aspect-[4/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden md:mt-12">
             <img src="../assets/img/rich-soil.webp" alt="Living, fertile soil" width="900" height="502" loading="lazy" decoding="async" class="w-full h-full object-cover">
             <figcaption class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-forest-950/85 to-transparent text-white font-serif text-xl">
               <span>Living soil</span>
             </figcaption>
           </figure>
-          <figure class="media-zoom relative aspect-[4/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden">
+          <figure class="media-zoom flex-shrink-0 w-[72vw] sm:w-[52vw] md:w-auto snap-start relative aspect-[4/3] md:aspect-[3/4] lg:aspect-[4/5] rounded-2xl overflow-hidden">
             <img src="../assets/img/earth-crops.webp" alt="Plots and olive groves" width="900" height="502" loading="lazy" decoding="async" class="w-full h-full object-cover">
             <figcaption class="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-forest-950/85 to-transparent text-white font-serif text-xl">
               <span>Plots &amp; olive groves</span>
@@ -319,7 +319,7 @@
         <!-- Services list -->
         <div class="grid md:grid-cols-2 gap-x-16 reveal">
 
-          <article class="service-row py-9 flex gap-6">
+          <article class="service-row py-5 sm:py-7 lg:py-9 flex gap-5 sm:gap-6">
             <span class="service-num font-serif text-2xl text-earth-500/70 transition-colors">01</span>
             <div class="flex flex-col gap-3">
               
@@ -330,7 +330,7 @@
             </div>
           </article>
 
-          <article class="service-row py-9 flex gap-6">
+          <article class="service-row py-5 sm:py-7 lg:py-9 flex gap-5 sm:gap-6">
             <span class="service-num font-serif text-2xl text-earth-500/70 transition-colors">02</span>
             <div class="flex flex-col gap-3">
               
@@ -341,7 +341,7 @@
             </div>
           </article>
 
-          <article class="service-row py-9 flex gap-6">
+          <article class="service-row py-5 sm:py-7 lg:py-9 flex gap-5 sm:gap-6">
             <span class="service-num font-serif text-2xl text-earth-500/70 transition-colors">03</span>
             <div class="flex flex-col gap-3">
               
@@ -352,7 +352,7 @@
             </div>
           </article>
 
-          <article class="service-row py-9 flex gap-6">
+          <article class="service-row py-5 sm:py-7 lg:py-9 flex gap-5 sm:gap-6">
             <span class="service-num font-serif text-2xl text-earth-500/70 transition-colors">04</span>
             <div class="flex flex-col gap-3">
               
@@ -363,7 +363,7 @@
             </div>
           </article>
 
-          <article class="service-row py-9 flex gap-6">
+          <article class="service-row py-5 sm:py-7 lg:py-9 flex gap-5 sm:gap-6">
             <span class="service-num font-serif text-2xl text-earth-500/70 transition-colors">05</span>
             <div class="flex flex-col gap-3">
               
@@ -374,7 +374,7 @@
             </div>
           </article>
 
-          <article class="service-row py-9 flex gap-6">
+          <article class="service-row py-5 sm:py-7 lg:py-9 flex gap-5 sm:gap-6">
             <span class="service-num font-serif text-2xl text-earth-500/70 transition-colors">06</span>
             <div class="flex flex-col gap-3">
               
@@ -390,7 +390,7 @@
     </section>
 
     <!-- ============================== VILLA CARE (ABSENT OWNERS) ============================== -->
-    <section id="care" class="relative bg-forest-900 text-cream py-24 lg:py-32 px-6 md:px-12 overflow-hidden">
+    <section id="care" class="relative bg-forest-900 text-cream py-14 sm:py-20 lg:py-32 px-6 md:px-12 overflow-hidden">
       <div class="absolute -right-24 -top-24 w-[28rem] h-[28rem] rounded-full border border-gold/15 pointer-events-none" aria-hidden="true"></div>
       <div class="absolute -right-8 -top-8 w-[20rem] h-[20rem] rounded-full border border-gold/10 pointer-events-none" aria-hidden="true"></div>
 
@@ -446,8 +446,8 @@
     </section>
 
     <!-- ============================== ABOUT GEORGE ============================== -->
-    <section id="about" class="py-24 lg:py-32 px-6 md:px-12">
-      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-14 lg:gap-20 items-center reveal">
+    <section id="about" class="py-14 sm:py-20 lg:py-32 px-6 md:px-12">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 sm:gap-14 lg:gap-20 items-center reveal">
 
         <figure class="lg:col-span-5 relative max-w-md w-full mx-auto">
           <div class="media-zoom relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-2xl ring-1 ring-earth-700/10">
@@ -489,8 +489,8 @@
     </section>
 
     <!-- ============================== PROCESS + ECO-CYCLE ============================== -->
-    <section id="process" class="bg-sand py-24 lg:py-32 px-6 md:px-12 border-y border-earth-700/10">
-      <div class="max-w-7xl mx-auto flex flex-col gap-20">
+    <section id="process" class="bg-sand py-14 sm:py-20 lg:py-32 px-6 md:px-12 border-y border-earth-700/10">
+      <div class="max-w-7xl mx-auto flex flex-col gap-12 sm:gap-16 lg:gap-20">
 
         <div class="grid lg:grid-cols-12 gap-8 items-end reveal">
           <div class="lg:col-span-7 flex flex-col gap-5">
@@ -610,8 +610,8 @@
     </section>
 
     <!-- ============================== SEASONS ============================== -->
-    <section id="seasons" class="py-24 lg:py-32 px-6 md:px-12">
-      <div class="max-w-7xl mx-auto flex flex-col gap-14 reveal">
+    <section id="seasons" class="py-14 sm:py-20 lg:py-32 px-6 md:px-12">
+      <div class="max-w-7xl mx-auto flex flex-col gap-10 sm:gap-14 reveal">
         <div class="grid lg:grid-cols-12 gap-8 items-end">
           <div class="lg:col-span-7 flex flex-col gap-5">
             <p class="eyebrow"><span>Ermionida calendar</span></p>
@@ -626,7 +626,7 @@
           </p>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
+        <div id="seasons-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8 sm:gap-y-12">
           <article data-season="spring" class="season-card pt-6 flex flex-col gap-4">
             <div class="flex items-center justify-between">
               
@@ -691,19 +691,45 @@
             <button type="button" onclick="scrollToContact(4)" class="link-arrow w-fit mt-1"><span>Book now</span><i class="ph ph-arrow-right"></i></button>
           </article>
         </div>
+
+        <button id="seasons-toggle-btn" type="button" aria-expanded="false" aria-controls="seasons-grid" class="js-only sm:hidden btn border border-earth-700/20 text-forest-800 px-5 py-3 text-sm w-full">
+          
+          <span>Show all 4 seasons</span>
+          <i class="ph ph-caret-down text-base transition-transform duration-300"></i>
+        </button>
       </div>
     </section>
 
     <!-- ============================== CALCULATOR ============================== -->
-    <section id="calculator" class="relative bg-forest-950 text-cream py-24 lg:py-32 px-6 md:px-12 overflow-hidden">
+    <section id="calculator" class="relative bg-forest-950 text-cream py-14 sm:py-20 lg:py-32 px-6 md:px-12 overflow-hidden">
       <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
         <img src="../assets/img/olive-grove-bg.webp" alt="" width="1024" height="1024" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-[0.12]">
         <div class="absolute inset-0 bg-gradient-to-br from-forest-950 via-forest-950/90 to-forest-900"></div>
       </div>
 
-      <div class="relative max-w-7xl mx-auto grid lg:grid-cols-12 gap-14 items-start reveal">
+      <div class="relative max-w-7xl mx-auto flex flex-col gap-6 lg:gap-0 reveal">
+
+        <!-- Mobile collapsible trigger (hidden on lg+ where calculator is always open) -->
+        <div class="lg:hidden flex flex-col gap-5">
+          <p class="eyebrow eyebrow-light"><span>What your land gains</span></p>
+          <h2 class="display text-3xl sm:text-4xl text-white">
+            
+            <span>Estimate your <em class="text-gold-light">green impact.</em></span>
+          </h2>
+          <p class="text-sm text-cream/75 leading-relaxed">
+            
+            <span>See how much water, natural mulch and CO₂ you gain every year with wood chipping.</span>
+          </p>
+          <button id="calc-toggle-btn" type="button" aria-expanded="false" aria-controls="calc-body" class="js-only btn btn-gold px-6 py-3.5 text-sm w-full justify-between">
+            
+            <span>Open calculator</span>
+            <i class="ph ph-plus text-lg transition-transform duration-300"></i>
+          </button>
+        </div>
+
+        <div id="calc-body" class="hidden lg:grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
         <div class="lg:col-span-6 flex flex-col gap-8">
-          <div class="flex flex-col gap-5">
+          <div class="hidden lg:flex flex-col gap-5">
             <p class="eyebrow eyebrow-light"><span>What your land gains</span></p>
             <h2 class="display text-4xl sm:text-5xl text-white">
               
@@ -787,11 +813,12 @@
           
           <p class="text-xs text-earth-500 text-center">*Indicative figures — real results depend on soil, plants and irrigation.</p>
         </div>
+        </div>
       </div>
     </section>
 
     <!-- ============================== FAQ ============================== -->
-    <section id="faq" class="py-24 lg:py-32 px-6 md:px-12">
+    <section id="faq" class="py-14 sm:py-20 lg:py-32 px-6 md:px-12">
       <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 reveal">
         <div class="lg:col-span-4 flex flex-col gap-5">
           <p class="eyebrow"><span>FAQ</span></p>
@@ -866,7 +893,7 @@
     </section>
 
     <!-- ============================== CONTACT ============================== -->
-    <section id="contact" class="bg-sand py-24 lg:py-32 px-6 md:px-12 border-t border-earth-700/10">
+    <section id="contact" class="bg-sand py-14 sm:py-20 lg:py-32 px-6 md:px-12 border-t border-earth-700/10">
       <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 lg:gap-16 items-start reveal">
 
         <div class="lg:col-span-5 flex flex-col gap-8">

@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initBackToTop();
   initScrollReveal();
   initCurrentSeasonHighlight();
+  initMobileCollapsibles();
 });
 
 /* ==========================================================================
@@ -457,4 +458,43 @@ function initCurrentSeasonHighlight() {
   if (!card) return;
   card.classList.add('is-now');
   card.querySelector('.season-now-badge')?.classList.remove('hidden');
+}
+
+/* ==========================================================================
+   12. MOBILE COLLAPSIBLES (Seasons & Calculator)
+   ========================================================================== */
+function initMobileCollapsibles() {
+  const seasonsBtn = document.getElementById('seasons-toggle-btn');
+  const seasonsGrid = document.getElementById('seasons-grid');
+  if (seasonsBtn && seasonsGrid) {
+    seasonsBtn.addEventListener('click', () => {
+      const expanded = seasonsGrid.classList.toggle('show-all');
+      seasonsBtn.setAttribute('aria-expanded', String(expanded));
+      seasonsBtn.querySelector('i')?.classList.toggle('rotate-180', expanded);
+      const label = seasonsBtn.querySelector('span');
+      if (label) {
+        label.textContent = expanded
+          ? t('Απόκρυψη εποχών', 'Hide other seasons')
+          : t('Δείτε και τις 4 εποχές', 'Show all 4 seasons');
+      }
+    });
+  }
+
+  const calcBtn = document.getElementById('calc-toggle-btn');
+  const calcBody = document.getElementById('calc-body');
+  if (calcBtn && calcBody) {
+    calcBtn.addEventListener('click', () => {
+      const willOpen = calcBody.classList.contains('hidden');
+      calcBody.classList.toggle('hidden', !willOpen);
+      calcBody.classList.toggle('grid', willOpen);
+      calcBtn.setAttribute('aria-expanded', String(willOpen));
+      calcBtn.querySelector('i')?.classList.toggle('rotate-45', willOpen);
+      const label = calcBtn.querySelector('span');
+      if (label) {
+        label.textContent = willOpen
+          ? t('Κλείσιμο υπολογιστή', 'Hide calculator')
+          : t('Άνοιγμα υπολογιστή', 'Open calculator');
+      }
+    });
+  }
 }
