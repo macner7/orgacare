@@ -529,3 +529,8 @@ html:not(.js) .js-only {
     transition: opacity 0.2s ease, visibility 0s !important;
   }
 }
+
+/* The menu has its own Call / WhatsApp buttons: hide the bottom bar while it is open */
+html.menu-open #mobile-bar {
+  display: none;
+}

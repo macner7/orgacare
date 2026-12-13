@@ -65,6 +65,7 @@ function initMobileMenu() {
     menu.setAttribute('aria-hidden', String(!open));
     menuBtn.setAttribute('aria-expanded', String(open));
     document.documentElement.style.overflow = open ? 'hidden' : '';
+    document.documentElement.classList.toggle('menu-open', open); // hides the bottom Call/WhatsApp bar
     if (open) {
       menu.removeAttribute('inert');
       setTimeout(() => closeBtn?.focus(), 50);
