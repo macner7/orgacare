@@ -190,6 +190,16 @@ p {
     box-shadow: 0 14px 30px -12px rgba(31, 157, 85, 0.55);
   }
 
+  .btn-viber {
+    background-color: #7360f2;
+    color: #fff;
+  }
+
+  .btn-viber:hover {
+    background-color: #5e4bd9;
+    box-shadow: 0 14px 30px -12px rgba(115, 96, 242, 0.55);
+  }
+
   .btn-ghost-light {
     border: 1px solid rgba(247, 244, 238, 0.35);
     color: var(--color-cream);
